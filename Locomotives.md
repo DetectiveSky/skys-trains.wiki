@@ -1,0 +1,21 @@
+The locomotives in this repo fall into two broad categories: Engines and Trams.
+
+### General information
+I have done my best to make each loco "ambidextrous", placing driver's seats on each side, but this has had the effect that the user will need to make some small modifications to allow the trains to be driven by mobs or Blaze Burners. Apologies, both for the inconvenience and for the surplus of seats this may create.
+
+# Engines
+The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
+
+## Killer Whale 4-2-0
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one.
+
+## Dolphin 4-2-0
+The tank-engine variant of the Killer Whale. Even a small coal bunker is better than nothing at all.
+
+## Landshark 0-2-4
+Essentially an early Killer Whale with a bunch of drills mounted to the back. It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it.
+
+# Trams
+The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
+
+Each tram is more or less the same: 0-2-2-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8.
