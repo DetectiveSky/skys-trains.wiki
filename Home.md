@@ -45,21 +45,44 @@ The Trams are boxy, designed more for shorter journeys within a base or city tha
 
 Each tram is more or less the same: 0-2-2-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
 
-# Rolling Stock
+###Gallery
+![2022-09-20_10 00 21](https://user-images.githubusercontent.com/41384786/191280478-7ea89231-0cdf-4697-91b6-e3a1a00589d3.png)
+![2022-09-20_10 01 24](https://user-images.githubusercontent.com/41384786/191280507-2efe3c34-a50c-4647-bada-9e28c277c2b0.png)
+![2022-09-20_10 02 38](https://user-images.githubusercontent.com/41384786/191280521-ef223d4b-6835-437e-a169-eda76d3fd8d9.png)
+![2022-09-20_10 03 34](https://user-images.githubusercontent.com/41384786/191280585-56b6e38d-d550-41d8-aed8-fda9e2f0546c.png)
+![2022-09-20_10 03 41](https://user-images.githubusercontent.com/41384786/191280611-adb3b975-12fc-4563-af6a-5e972544a41f.png)
 
-Also called "trucks" or "coaches" in Britain, depending on what it's meant to carry.
+# Rolling Stock
 
 ## Tankers
 So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank.
 
-![2022-07-14_20 03 55](https://user-images.githubusercontent.com/41384786/191164528-1f189f78-4c8a-4a75-8285-a9de24947dda.png)
-The 13-block-long, three-tank tanker in all its glory.
+### Gallery
+![2022-09-20_10 01 03](https://user-images.githubusercontent.com/41384786/191280986-3c4b363f-a3dc-4a65-b4fb-f6f39ee2ed9d.png)
+![2022-09-20_10 00 32](https://user-images.githubusercontent.com/41384786/191280900-15f21338-04ee-462b-9a2e-b6ae9696bdda.png)
+![2022-09-20_10 03 24](https://user-images.githubusercontent.com/41384786/191281110-afb0d8df-85e1-4108-8d83-4ae70d4f4b9a.png)
 
 ## Vault Cars
 Carries Items. Comes in three sizes: 5 blocks, 9 blocks, and 11 blocks. Unfortunately, the Vault reaches maximum size when the car is 11 blocks long. If enough interest is garnered (and/or I feel like it) I may make and add a 13-block-long vault car to the mix, to standardize it with the tank cars, or perhaps vice versa - I shrink the 13-block-long tank car down to 11 blocks. Probably the former, the latter feels too cursed.
 
+### Gallery
+![2022-09-20_10 01 13](https://user-images.githubusercontent.com/41384786/191281026-f70ec4d5-c94c-494f-921e-109d7a41d0f7.png)
+![2022-09-20_10 00 48](https://user-images.githubusercontent.com/41384786/191280966-289d2893-8b89-4884-839a-82bda8fca694.png)
+![2022-09-20_10 03 09](https://user-images.githubusercontent.com/41384786/191281074-de25e3bf-9126-463d-b2cb-2721d1c0d047.png)
+
 ## Flatcars
-Allows for user customization of transport method. No stakes or extra glue are provided. Comes in sizes ranging from 3 blocks long to 13 blocks long.
+Allows for user customization of transport method. No stakes or extra glue are provided. Comes in sizes ranging from 3 blocks long to 13 blocks long. The only images are of the 3- and 7-block-long flatcars, as the other variants could be taken from existing freight car chassis.
+
+### Gallery
+![2022-09-20_10 03 49](https://user-images.githubusercontent.com/41384786/191281171-718d0741-494b-462d-a96b-fe2f55f49262.png)
+![2022-09-20_10 03 57](https://user-images.githubusercontent.com/41384786/191281183-20994da7-eb4f-496b-b2af-fc5e2b23bfac.png)
 
 ## Carriages
 Lets users ride the train. Comes in two sizes: 5 blocks long (seating 4) and 9 blocks long (seating 10). Both sizes come with lights and doors for travel between cars.
+
+### Gallery
+![2022-09-20_09 58 34](https://user-images.githubusercontent.com/41384786/191279746-74080125-1459-4841-8d3e-f0f514d04f7c.png)
+![2022-09-20_09 59 35](https://user-images.githubusercontent.com/41384786/191280007-2dff74c3-4090-4ce6-ba2d-d503d3630598.png)
+![2022-09-20_09 58 46](https://user-images.githubusercontent.com/41384786/191280191-60fae653-55a6-4bb5-a3fb-10a60e3ea51b.png)
+![2022-09-20_09 59 01](https://user-images.githubusercontent.com/41384786/191280197-2df3eb92-56ef-4180-b7f3-e9158bc09454.png)
+![2022-09-20_09 59 49](https://user-images.githubusercontent.com/41384786/191280199-3a32ec7c-5e1f-43f7-8ab4-a9afd0c885e4.png)
