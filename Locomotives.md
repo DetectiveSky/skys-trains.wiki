@@ -8,11 +8,17 @@ The Engines are streamlined, meant to evoke Gresley's A4s, and have functional w
 ### Killer Whale 4-2-0
 Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one.
 
+![2022-07-21_00 10 15](https://user-images.githubusercontent.com/41384786/191163182-0db6b45b-1945-4ed5-a806-ee2288fb1dbb.png)
+
 ### Dolphin 4-2-0
 The tank-engine variant of the Killer Whale. Even a small coal bunker is better than nothing at all.
 
+![2022-07-21_00 12 10](https://user-images.githubusercontent.com/41384786/191163149-41e5e1cf-d15f-4945-ac8c-47e88c3dc8f4.png)
+
 ### Landshark 0-2-4
 Essentially an early Killer Whale with a bunch of drills mounted to the back. It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it.
+
+![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163117-11b0e7a2-24c0-46f0-88bc-b4985655aa2d.png)
 
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
