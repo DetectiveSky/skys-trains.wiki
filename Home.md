@@ -45,7 +45,7 @@ The Trams are boxy, designed more for shorter journeys within a base or city tha
 
 Each tram is more or less the same: 0-2-2-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
 
-###Gallery
+### Gallery
 ![2022-09-20_10 00 21](https://user-images.githubusercontent.com/41384786/191280478-7ea89231-0cdf-4697-91b6-e3a1a00589d3.png)
 ![2022-09-20_10 01 24](https://user-images.githubusercontent.com/41384786/191280507-2efe3c34-a50c-4647-bada-9e28c277c2b0.png)
 ![2022-09-20_10 02 38](https://user-images.githubusercontent.com/41384786/191280521-ef223d4b-6835-437e-a169-eda76d3fd8d9.png)
