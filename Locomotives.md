@@ -16,7 +16,7 @@ The tank-engine variant of the Killer Whale. Even a small coal bunker is better 
 ![2022-07-21_00 12 10](https://user-images.githubusercontent.com/41384786/191163149-41e5e1cf-d15f-4945-ac8c-47e88c3dc8f4.png)
 
 ### Landshark 0-2-4
-Essentially an early Killer Whale with a bunch of drills mounted to the back. It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it.
+Essentially an early Killer Whale with a bunch of drills mounted to the back (note the engine is depicted here facing right). It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it.
 
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163117-11b0e7a2-24c0-46f0-88bc-b4985655aa2d.png)
 
