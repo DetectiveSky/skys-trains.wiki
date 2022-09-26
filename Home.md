@@ -40,6 +40,11 @@ Essentially an early Killer Whale with a bunch of drills mounted to the back (no
 
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
 
+### Big Blue 4-4-0
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Killer Whale.
+
+![2022-09-26_17 41 41 copy](https://user-images.githubusercontent.com/41384786/192387063-e564c4b8-562c-4717-8635-439b5a998a4c.png)
+
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
 
