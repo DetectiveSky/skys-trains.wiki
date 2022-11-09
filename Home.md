@@ -25,25 +25,30 @@ I have done my best to make each loco "ambidextrous", placing driver's seats on 
 ## Engines
 The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
 
-### Killer Whale 4-2-0
-Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one.
+### Beluga 4-2-0
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of Nov. 9 a low-mounted item interface has been added to the tender to allow the engine to stock up on coal.
 
-![2022-07-21_00 10 15](https://user-images.githubusercontent.com/41384786/191163751-fa9f9418-0ed0-4db5-a378-1197937e7711.png)
+![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 
 ### Dolphin 4-2-0
 The tank-engine variant of the Killer Whale. Even a small coal bunker is better than nothing at all.
 
-![2022-07-21_00 12 10](https://user-images.githubusercontent.com/41384786/191163739-b33ab5c5-b5a7-4b7e-a84a-5366a1a68a8f.png)
+![2022-11-09_16 02 38](https://user-images.githubusercontent.com/41384786/200954359-e0e91f76-dda3-45fb-9cd6-b2c602bd5f5e.png)
 
 ### Landshark 0-2-4
-Essentially an early Killer Whale with a bunch of drills mounted to the back (note the engine is depicted here facing right). It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it, and it should be noted that making this engine drivable by mobs or a Blaze Burner requires moving the chest for holding items and supplies.
+Essentially an early Beluga with a bunch of drills mounted to the back (note the engine is depicted here facing right). It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it, and it should be noted that making this engine drivable by mobs or a Blaze Burner requires moving the chest for holding items and supplies.
 
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
 
-### Big Blue 4-4-0
-I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Killer Whale.
+### Killer Whale 4-4-0
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of Nov. 9 there is now a low-slung item interface in the tender for loading coal.
 
-![2022-09-26_17 41 41 copy](https://user-images.githubusercontent.com/41384786/192387063-e564c4b8-562c-4717-8635-439b5a998a4c.png)
+![2022-11-09_17 00 18](https://user-images.githubusercontent.com/41384786/200954659-16ede91f-4093-429b-984d-f5e3869a4f65.png)
+
+### Great Blue 4-6-0
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has three times the coal capacity of the other engines.
+
+![2022-11-09_17 00 30](https://user-images.githubusercontent.com/41384786/200955413-e63f93b2-dfcf-4f58-8e21-8c2d57c5ba33.png)
 
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
@@ -115,10 +120,8 @@ Much like the Boxcars, allowing for more aesthetic trains at the cost of storage
 The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers, while the 2-plank car contains only hoppers and a layer of empty space. Because of the order in which I built them, there is no image for an empty 1-plank car.
 
 ### Gallery
-![2022-11-09_11 10 33](https://user-images.githubusercontent.com/41384786/200890186-ba3a3dc9-aec1-442b-8cf5-4c819d7346a5.png)
-![2022-11-09_11 10 39](https://user-images.githubusercontent.com/41384786/200890192-12b3000b-232d-4bcc-bb86-a87f2204beb4.png)
-![2022-11-09_11 10 44](https://user-images.githubusercontent.com/41384786/200890194-83ec4b13-541f-41f7-8acc-d834a5944f66.png)
-![2022-11-09_11 21 34](https://user-images.githubusercontent.com/41384786/200890279-98d09558-73fc-4863-8012-5fa22241852f.png)
+![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
+![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
 
 ![2022-11-09_11 10 51](https://user-images.githubusercontent.com/41384786/200890330-a8e54c62-b9bd-40b7-b331-33678827b60a.png)
 
