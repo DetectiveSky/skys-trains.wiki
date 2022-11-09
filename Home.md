@@ -82,7 +82,7 @@ As of November 2022, there is now a second vault car design with the storage int
 ![2022-09-20_10 00 48](https://user-images.githubusercontent.com/41384786/191280966-289d2893-8b89-4884-839a-82bda8fca694.png)
 ![2022-09-20_10 03 09](https://user-images.githubusercontent.com/41384786/191281074-de25e3bf-9126-463d-b2cb-2721d1c0d047.png)
 
-![2022-11-09_11 09 38](https://user-images.githubusercontent.com/41384786/200888111-de8b19fd-6744-4d18-af0b-37cc1cdb3d37.png)
+![2022-11-09_16 58 26](https://user-images.githubusercontent.com/41384786/200955911-6ead406c-a77c-4916-a9f6-d2822e58b976.png)
 ![2022-11-09_11 09 48](https://user-images.githubusercontent.com/41384786/200888112-d4250064-c494-4e38-aaed-f734c624dfee.png)
 ![2022-11-09_11 10 01](https://user-images.githubusercontent.com/41384786/200888115-b3665434-878d-432a-8157-4a12bbc774cf.png)
 
@@ -122,8 +122,6 @@ The 1-plank car has additional presets filled with barrels, chests, Item Vaults,
 ### Gallery
 ![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
 ![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
-
-![2022-11-09_11 10 51](https://user-images.githubusercontent.com/41384786/200890330-a8e54c62-b9bd-40b7-b331-33678827b60a.png)
 
 ## Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
