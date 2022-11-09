@@ -70,10 +70,16 @@ So named because I got tired of calling them "tank cars" in the filename. Carrie
 ## Vault Cars
 Carries Items. Comes in three sizes: 5 blocks, 9 blocks, and 11 blocks. Unfortunately, the Vault reaches maximum size when the car is 11 blocks long. If enough interest is garnered (and/or I feel like it) I may make and add a 13-block-long vault car to the mix, to standardize it with the tank cars, or perhaps vice versa - I shrink the 13-block-long tank car down to 11 blocks. Probably the former, the latter feels too cursed.
 
+As of November 2022, there is now a second vault car design with the storage interface embedded into the flatcar, to allow for unloading setups lower to the ground and to match a bit more with the plank cars and hopper car.
+
 ### Gallery
 ![2022-09-20_10 01 13](https://user-images.githubusercontent.com/41384786/191281026-f70ec4d5-c94c-494f-921e-109d7a41d0f7.png)
 ![2022-09-20_10 00 48](https://user-images.githubusercontent.com/41384786/191280966-289d2893-8b89-4884-839a-82bda8fca694.png)
 ![2022-09-20_10 03 09](https://user-images.githubusercontent.com/41384786/191281074-de25e3bf-9126-463d-b2cb-2721d1c0d047.png)
+
+![2022-11-09_11 09 38](https://user-images.githubusercontent.com/41384786/200888111-de8b19fd-6744-4d18-af0b-37cc1cdb3d37.png)
+![2022-11-09_11 09 48](https://user-images.githubusercontent.com/41384786/200888112-d4250064-c494-4e38-aaed-f734c624dfee.png)
+![2022-11-09_11 10 01](https://user-images.githubusercontent.com/41384786/200888115-b3665434-878d-432a-8157-4a12bbc774cf.png)
 
 ## Flatcars
 Allows for user customization of transport method. No stakes or extra glue are provided. Comes in sizes ranging from 3 blocks long to 13 blocks long. The only images are of the 3- and 7-block-long flatcars, as the other variants could be taken from existing freight car chassis.
@@ -91,3 +97,33 @@ Lets users ride the train. Comes in two sizes: 5 blocks long (seating 4) and 9 b
 ![2022-09-20_09 58 46](https://user-images.githubusercontent.com/41384786/191280191-60fae653-55a6-4bb5-a3fb-10a60e3ea51b.png)
 ![2022-09-20_09 59 01](https://user-images.githubusercontent.com/41384786/191280197-2df3eb92-56ef-4180-b7f3-e9158bc09454.png)
 ![2022-09-20_09 59 49](https://user-images.githubusercontent.com/41384786/191280199-3a32ec7c-5e1f-43f7-8ab4-a9afd0c885e4.png)
+
+## Boxcars
+Functions similar to the vault car, but allows for a more aesthetic train, at the cost of storage space. Comes in two-axle and four-axle variants, measuring 7 and 11 blocks each, with two different variants, one with barrels, one with Item Vaults.
+
+### Gallery
+![2022-11-09_11 10 25](https://user-images.githubusercontent.com/41384786/200889037-71048c0f-ee4b-4b2d-908a-0a19dc4b652d.png)
+![2022-11-09_11 10 15](https://user-images.githubusercontent.com/41384786/200889060-00922c9b-7c5f-4aa4-87f4-3a52dc87f60a.png)
+![2022-11-09_11 11 19](https://user-images.githubusercontent.com/41384786/200889153-8c11902a-f50c-45a8-bd0d-83e765c6a68e.png)
+![2022-11-09_11 11 35](https://user-images.githubusercontent.com/41384786/200889155-aade0f6d-57ee-4183-85a6-9d8f7a8e8d16.png)
+![2022-11-09_11 21 47](https://user-images.githubusercontent.com/41384786/200889200-4df5c1f2-bb68-47b9-a556-ca1571c94856.png)
+![2022-11-09_11 22 02](https://user-images.githubusercontent.com/41384786/200889205-839e6ace-edc4-479b-a4aa-9c94ee4bccb4.png)
+
+## Plank Cars
+Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
+
+The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers, while the 2-plank car contains only hoppers and a layer of empty space. Because of the order in which I built them, there is no image for an empty 1-plank car.
+
+### Gallery
+![2022-11-09_11 10 33](https://user-images.githubusercontent.com/41384786/200890186-ba3a3dc9-aec1-442b-8cf5-4c819d7346a5.png)
+![2022-11-09_11 10 39](https://user-images.githubusercontent.com/41384786/200890192-12b3000b-232d-4bcc-bb86-a87f2204beb4.png)
+![2022-11-09_11 10 44](https://user-images.githubusercontent.com/41384786/200890194-83ec4b13-541f-41f7-8acc-d834a5944f66.png)
+![2022-11-09_11 21 34](https://user-images.githubusercontent.com/41384786/200890279-98d09558-73fc-4863-8012-5fa22241852f.png)
+
+![2022-11-09_11 10 51](https://user-images.githubusercontent.com/41384786/200890330-a8e54c62-b9bd-40b7-b331-33678827b60a.png)
+
+## Hopper
+Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
+
+### Gallery
+![2022-11-09_11 11 06](https://user-images.githubusercontent.com/41384786/200890769-869d740e-a87c-4b86-ae44-70314be207ba.png)
