@@ -30,12 +30,12 @@ Named for its shape. Early versions had no tender; that came later once I realiz
 
 ![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 
-### Dolphin 4-2-0
+### Dolphin 4-2-0T
 The tank-engine variant of the Beluga. Even a small coal bunker is better than nothing at all.
 
-![2022-11-09_16 02 38](https://user-images.githubusercontent.com/41384786/200954359-e0e91f76-dda3-45fb-9cd6-b2c602bd5f5e.png)
+![2022-11-10_10 10 41](https://user-images.githubusercontent.com/41384786/201132434-93c75da8-3282-4257-944c-0b89eb840b0d.png)
 
-### Landshark 0-2-4
+### Landshark 0-2-4T
 Essentially an early Beluga with a bunch of drills mounted to the back (note the engine is depicted here facing right). It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it, and it should be noted that making this engine drivable by mobs or a Blaze Burner requires moving the chest for holding items and supplies.
 
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
@@ -56,7 +56,7 @@ So named for its double ended design. Inspired by the SR Leader class.
 ![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
 ![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
 
-### Porpoise 0-4-0
+### Porpoise 0-4-0T
 I wanted to make a little shunter to go with Dolphin - it's essentially Dolphin but smaller.
 
 ![2022-11-10_09 57 46](https://user-images.githubusercontent.com/41384786/201130398-02ebcb4a-4d23-46f5-9cf2-121ba53f0534.png)
