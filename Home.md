@@ -43,12 +43,12 @@ Essentially an early Beluga with a bunch of drills mounted to the back (note the
 ### Killer Whale 4-4-0
 I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of Nov. 9 there is now a low-slung item interface in the tender for loading coal.
 
-![2022-11-09_17 00 18](https://user-images.githubusercontent.com/41384786/200954659-16ede91f-4093-429b-984d-f5e3869a4f65.png)
+![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
 
 ### Great Blue 4-6-0
 This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has three times the coal capacity of the other engines. In total, it has six bogies and is 22 blocks long.
 
-![2022-11-09_17 00 30](https://user-images.githubusercontent.com/41384786/200955413-e63f93b2-dfcf-4f58-8e21-8c2d57c5ba33.png)
+![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
 
 ### Hammerhead Steam-Electric
 So named for its double ended design. Inspired by the SR Leader class.
@@ -56,10 +56,15 @@ So named for its double ended design. Inspired by the SR Leader class.
 ![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
 ![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
 
+### Porpoise 0-4-0
+I wanted to make a little shunter to go with Dolphin - it's essentially Dolphin but smaller.
+
+![2022-11-10_09 57 46](https://user-images.githubusercontent.com/41384786/201130398-02ebcb4a-4d23-46f5-9cf2-121ba53f0534.png)
+
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
 
-Each tram is more or less the same: 0-2-2-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
+Each tram is more or less the same: 0-4-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
 
 ### Gallery
 ![2022-09-20_10 00 21](https://user-images.githubusercontent.com/41384786/191280478-7ea89231-0cdf-4697-91b6-e3a1a00589d3.png)
