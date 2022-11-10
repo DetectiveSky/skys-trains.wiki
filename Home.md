@@ -31,7 +31,7 @@ Named for its shape. Early versions had no tender; that came later once I realiz
 ![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 
 ### Dolphin 4-2-0
-The tank-engine variant of the Killer Whale. Even a small coal bunker is better than nothing at all.
+The tank-engine variant of the Beluga. Even a small coal bunker is better than nothing at all.
 
 ![2022-11-09_16 02 38](https://user-images.githubusercontent.com/41384786/200954359-e0e91f76-dda3-45fb-9cd6-b2c602bd5f5e.png)
 
