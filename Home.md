@@ -46,9 +46,15 @@ I felt like making one of those fancy shmancy trains that look like they're putt
 ![2022-11-09_17 00 18](https://user-images.githubusercontent.com/41384786/200954659-16ede91f-4093-429b-984d-f5e3869a4f65.png)
 
 ### Great Blue 4-6-0
-This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has three times the coal capacity of the other engines.
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has three times the coal capacity of the other engines. In total, it has six bogies and is 22 blocks long.
 
 ![2022-11-09_17 00 30](https://user-images.githubusercontent.com/41384786/200955413-e63f93b2-dfcf-4f58-8e21-8c2d57c5ba33.png)
+
+### Hammerhead Steam-Electric
+So named for its double ended design. Inspired by the SR Leader class.
+
+![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
+![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
 
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
@@ -117,11 +123,14 @@ Functions similar to the vault car, but allows for a more aesthetic train, at th
 ## Plank Cars
 Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
 
-The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers, while the 2-plank car contains only hoppers and a layer of empty space. Because of the order in which I built them, there is no image for an empty 1-plank car.
+The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers, while the 2-plank car contains only hoppers and a layer of empty space.
 
 ### Gallery
 ![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
 ![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
+![2022-11-09_22 17 29](https://user-images.githubusercontent.com/41384786/200993761-9bc7a707-6da4-4dcc-bb31-e394e4309ff3.png)
+
+![2022-11-09_22 11 24](https://user-images.githubusercontent.com/41384786/200993774-bab867d0-957b-42f1-b553-85d269e551ad.png)
 
 ## Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
