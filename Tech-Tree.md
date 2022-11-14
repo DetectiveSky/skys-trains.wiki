@@ -32,4 +32,4 @@ Again, this milestone seems rather trivial, but creating the passenger carriages
 
 ## Incredibly Cheap Wood, Copper, and Coal, as well as extensive long-distance routes
 
-This repo's crowning jewel, Big Blue, is a monster of an engine, and is incredibly expensive due to its large boiler. Due to its large number of bogies, it shines best on smaller-capacity express services that require little stopping and cross long distances between fuelling stops.
+This repo's crowning jewel, Big Blue, is a monster of an engine, and is incredibly expensive due to its large boiler. Due to its large number of bogies and enormous tender, it shines best on smaller-capacity express services that require little stopping and cross long distances between fuelling stops.
