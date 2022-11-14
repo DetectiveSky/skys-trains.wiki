@@ -6,7 +6,7 @@ This repo is a collection of structure files designed with Create 0.5 in Minecra
 ## General information
 All vehicles in this repo are made with a width of 3 blocks + 2 trapdoors in mind - mechanically, this is a loading gauge of 5 blocks, though in practice it's closer to 4 blocks with a weird offset.
 
-All cargo loading is aligned to the same height of 4 blocks above the cargo bed. Additionally, each freight car and cargo tram has its own loading/unloading interface. Use of a single interface for the whole train is something I'm not sure is possible yet. Besides, where would it go on the non-tram engines?
+All cargo loading is aligned to the same height of 4 blocks above the cargo bed (but note this has been deviated from since it has been written). Additionally, each freight car and cargo tram has its own loading/unloading interface. Use of a single interface for the whole train is something I'm not sure is possible yet.
 
 Platforms would ideally be set 1 or 2 blocks aboveground: each vehicle in this repo has its "deck" level with the tops of its bogies.
 
@@ -76,7 +76,7 @@ Each tram is more or less the same: 0-4-0, with some simple boards on the sides.
 # Rolling Stock
 
 ## Tankers
-So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank.
+So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank. As of November 2022 a second version with a low mounted interface (similar to the vault car alternates) have been added.
 
 ### Gallery
 ![2022-09-20_10 01 03](https://user-images.githubusercontent.com/41384786/191280986-3c4b363f-a3dc-4a65-b4fb-f6f39ee2ed9d.png)
