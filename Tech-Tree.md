@@ -20,7 +20,7 @@ Charcoal can also be used to reach this milestone, but it is largely a question 
 
 ## Cheap Iron
 
-Create makes iron renewable far, far more easily, and its primary use is to build vaults: once iron is cheap enough, building the vault-tram prefab and vaultflats becomes trivial. The Landshark Tunnel Bore is also made far cheaper by a good source of iron, as are the more iron-heavy 2-plank car and bogie hopper.
+Create makes iron renewable far, far more easily, and its primary use is to build vaults: once iron is cheap enough, building the vault-tram prefab, vault-filled plank cars and boxcars, and vaultflats becomes trivial. The Landshark Tunnel Bore is also made far cheaper by a good source of iron, as are the more iron-heavy 2-plank car and bogie hopper.
 
 ## Cheap Glass
 
