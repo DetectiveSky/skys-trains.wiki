@@ -14,7 +14,7 @@ Apologies for any suboptimal superglue use when loading from Creative; I made th
 
 Fair warning, these NBTs all use a lot of spruce-wood components, and all the seats are red. Any changes to this I leave as an exercise to the user.
 
-I haven't tested using these in Survival Mode yet, but the idea is that one makes a schematic of the train stuff they want to use, feeds it (plus materials) to a Schematicannon, and then comes back later to find a completed train component. As of the time of writing, I have no idea if the Schematicannon can print train bogies onto a train under construction.
+The idea is that one makes a schematic of the train stuff they want to use, feeds it (plus materials) to a Schematicannon, and then comes back later to find a completed train component. This has been verified to work - the Schematicannon is capable of printing train bogies onto valid track given train casings.
 
 # Locomotives
 
