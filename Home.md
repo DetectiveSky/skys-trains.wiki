@@ -26,7 +26,7 @@ I have done my best to make each loco "ambidextrous", placing driver's seats on 
 The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
 
 ### Beluga 4-2-0
-Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of Nov. 9 a low-mounted item interface has been added to the tender to allow the engine to stock up on coal.
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on coal.
 
 ![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 
@@ -41,7 +41,7 @@ Essentially an early Beluga with a bunch of drills mounted to the back (note the
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
 
 ### Killer Whale 4-4-0
-I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of Nov. 9 there is now a low-slung item interface in the tender for loading coal.
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading coal.
 
 ![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
 
