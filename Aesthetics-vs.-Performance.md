@@ -15,7 +15,7 @@ When choosing the freight cars to assign to a train, it is most important to con
 
 ## Capacities and Freight Density
 
-For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave 1 block between cars! The freight density figures will not have this accounted for.
+For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave 1 block between cars! The freight density figures will not have this accounted for. The list below is sorted by total capacity.
 
 * 2-plank/1-plank with hoppers - 75 stacks - 10.71 stacks/block
 * Bogie hopper ---------------- 140 stacks - 12.73 stacks/block
