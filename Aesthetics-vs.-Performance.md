@@ -12,3 +12,22 @@ In addition, the advantage of tank engines over tender engines on smaller lines 
 ## Choosing Freight Cars
 
 When choosing the freight cars to assign to a train, it is most important to consider what it might be carrying: Unfortunately, Create trains will consume fuel from their consist to speed up the train, so if it can be used to fuel a furnace, it needs to be stored in vaults - meaning 1-planks or boxcars or even vaultflats. Other than this, it is important to consider real railways and their solutions: Most particulates are ideally carried in hoppers or plank cars, and boxcars are typically used more for palettes of finished goods. However, boxcars used like hoppers are not unheard of. In addition, it is a good idea to mix up the consist wherever possible - using only one car can get boring to look at!
+
+## Capacities and Freight Density
+
+For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave 1 block between cars! The freight density figures will not have this accounted for.
+
+2-plank/1-plank with hoppers - 75 stacks - 10.71 stacks/block
+Bogie hopper ---------------- 140 stacks - 12.73 stacks/block
+Flatbed tram with 8 barrels - 216 stacks - 30.86 stacks/block
+1-plank with vaults --------- 300 stacks - 42.86 stacks/block
+Boxcar with vaults ---------- 320 stacks - 45.71 stacks/block
+1-plank with barrels/chests - 405 stacks - 57.86 stacks/block
+Boxcar with barrels --------- 432 stacks - 61.61 stacks/block
+Small vaultflat/vault tram -- 540 stacks - 77.14 stacks/block
+Bogie boxcar with vaults ---- 640 stacks - 58.18 stacks/block
+Bogie boxcar with barrels --- 864 stacks - 78.55 stacks/block
+Medium vaultflat ----------- 1260 stacks - 140.0 stacks/block
+Large vaultflat ------------ 1620 stacks - 147.3 stacks/block
+
+
