@@ -11,7 +11,7 @@ In addition, the advantage of tank engines over tender engines on smaller lines 
 
 ## Choosing Freight Cars
 
-When choosing the freight cars to assign to a train, it is most important to consider what it might be carrying: Unfortunately, Create trains will consume fuel from their consist to speed up the train, so if it can be used to fuel a furnace, it needs to be stored in vaults - meaning 1-planks or boxcars or even vaultflats. Other than this, it is important to consider real railways and their solutions: Most particulates are ideally carried in hoppers or plank cars, and boxcars are typically used more for palettes of finished goods. However, boxcars used like hoppers are not unheard of. In addition, it is a good idea to mix up the consist wherever possible - using only one car can get boring to look at!
+When choosing the freight cars to assign to a train, it is most important to consider what it might be carrying: Unfortunately, Create trains will consume fuel from their consist to speed up the train, so if it can be used to fuel a furnace, it needs to be stored in vaults - meaning 1-planks or boxcars or even vaultflats. Other than this, it is important to consider real railways and their solutions: Most particulates are ideally carried in hoppers or plank cars, large articles like logs are carried on flatcars with stakes, and boxcars are typically used more for palettes of finished goods. However, boxcars used like hoppers are not unheard of. In addition, it is a good idea to mix up the consist wherever possible - using only one car can get boring to look at!
 
 ## Capacities and Freight Density
 
