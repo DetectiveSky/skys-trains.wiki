@@ -8,7 +8,7 @@ As one starts out, train components are ludicrously expensive - so assuming a be
 
 ## Cheap Wood
 
-Because these trains are not made in a vacuum, the player is likely to have a solid wood supply by the time they reach train technology - and thus by then they will be able to afford the empty (and prefab container-filled) 1-plank cars and barrel-filled boxcars. Fluid transport is still quite expensive, however, as is vault-transported freight.
+Because these trains are not made in a vacuum, the player is likely to have a solid wood supply by the time they reach train technology - and thus by then they will be able to afford the empty (and prefab container-filled) stake flats, 1-plank cars and barrel-filled boxcars. Fluid transport is still quite expensive, however, as is vault-transported freight.
 
 ## Cheap Copper
 
