@@ -83,7 +83,9 @@ So named because I got tired of calling them "tank cars" in the filename. Carrie
 ![2022-09-20_10 00 32](https://user-images.githubusercontent.com/41384786/191280900-15f21338-04ee-462b-9a2e-b6ae9696bdda.png)
 ![2022-09-20_10 03 24](https://user-images.githubusercontent.com/41384786/191281110-afb0d8df-85e1-4108-8d83-4ae70d4f4b9a.png)
 
-## Vault Cars
+![2022-11-15_18 46 19](https://user-images.githubusercontent.com/41384786/202053767-69c5bfec-7d14-414d-9207-f5c5c1c712b5.png)
+
+## Vaultflats
 Carries Items. Comes in three sizes: 5 blocks, 9 blocks, and 11 blocks. Unfortunately, the Vault reaches maximum size when the car is 11 blocks long. If enough interest is garnered (and/or I feel like it) I may make and add a 13-block-long vault car to the mix, to standardize it with the tank cars, or perhaps vice versa - I shrink the 13-block-long tank car down to 11 blocks. Probably the former, the latter feels too cursed.
 
 As of November 2022, there is now a second vault car design with the storage interface embedded into the flatcar, to allow for unloading setups lower to the ground and to match a bit more with the plank cars and hopper car.
@@ -93,9 +95,7 @@ As of November 2022, there is now a second vault car design with the storage int
 ![2022-09-20_10 00 48](https://user-images.githubusercontent.com/41384786/191280966-289d2893-8b89-4884-839a-82bda8fca694.png)
 ![2022-09-20_10 03 09](https://user-images.githubusercontent.com/41384786/191281074-de25e3bf-9126-463d-b2cb-2721d1c0d047.png)
 
-![2022-11-09_16 58 26](https://user-images.githubusercontent.com/41384786/200955911-6ead406c-a77c-4916-a9f6-d2822e58b976.png)
-![2022-11-09_11 09 48](https://user-images.githubusercontent.com/41384786/200888112-d4250064-c494-4e38-aaed-f734c624dfee.png)
-![2022-11-09_11 10 01](https://user-images.githubusercontent.com/41384786/200888115-b3665434-878d-432a-8157-4a12bbc774cf.png)
+![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
 
 ## Flatcars
 Allows for user customization of transport method. No stakes or extra glue are provided. Comes in sizes ranging from 3 blocks long to 13 blocks long. The only images are of the 3- and 7-block-long flatcars, as the other variants could be taken from existing freight car chassis.
@@ -142,3 +142,9 @@ Much like the Boxcars, styled after a modern hopper car. It only has low-mounted
 
 ### Gallery
 ![2022-11-09_11 11 06](https://user-images.githubusercontent.com/41384786/200890769-869d740e-a87c-4b86-ae44-70314be207ba.png)
+
+## Stakeflats
+Again, these are more aesthetically oriented, but with this many barrels they're able to contend with the vaultflats.
+
+### Gallery
+![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
