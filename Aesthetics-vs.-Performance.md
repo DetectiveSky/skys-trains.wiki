@@ -17,17 +17,19 @@ When choosing the freight cars to assign to a train, it is most important to con
 
 For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave 1 block between cars! The freight density figures will not have this accounted for. The list below is sorted by total capacity.
 
-* 2-plank/1-plank with hoppers - 75 stacks - 10.71 stacks/block
-* Bogie hopper ---------------- 140 stacks - 12.73 stacks/block
-* Flatbed tram with 8 barrels - 216 stacks - 30.86 stacks/block
-* 1-plank with vaults --------- 300 stacks - 42.86 stacks/block
-* Boxcar with vaults ---------- 320 stacks - 45.71 stacks/block
-* 1-plank with barrels/chests - 405 stacks - 57.86 stacks/block
-* Boxcar with barrels --------- 432 stacks - 61.61 stacks/block
-* Small vaultflat/vault tram -- 540 stacks - 77.14 stacks/block
-* Bogie boxcar with vaults ---- 640 stacks - 58.18 stacks/block
-* Bogie boxcar with barrels --- 864 stacks - 78.55 stacks/block
-* Medium vaultflat ----------- 1260 stacks - 140.0 stacks/block
-* Large vaultflat ------------ 1620 stacks - 147.3 stacks/block
+* 2-plank/1-plank with hoppers -------------------------------- 75 stacks - 10.71 stacks/block
+* Bogie hopper ----------------------------------------------- 140 stacks - 12.73 stacks/block
+* Flatbed tram with 8 barrels -------------------------------- 216 stacks - 30.86 stacks/block
+* Small stakeflat with barrels ------------------------------- 243 stacks - 48.60 stacks/block
+* 1-plank with vaults ---------------------------------------- 300 stacks - 42.86 stacks/block
+* Boxcar with vaults ----------------------------------------- 320 stacks - 45.71 stacks/block
+* 1-plank with barrels/chests/medium stakeflat with barrels -- 405 stacks - 57.86 stacks/block
+* Boxcar with barrels ---------------------------------------- 432 stacks - 61.61 stacks/block
+* Small vaultflat/vault tram --------------------------------- 540 stacks - 77.14 stacks/block
+* Large stakeflat with barrels ------------------------------- 567 stacks - 63.00 stacks/block
+* Bogie boxcar with vaults ----------------------------------- 640 stacks - 58.18 stacks/block
+* Bogie boxcar with barrels ---------------------------------- 864 stacks - 78.55 stacks/block
+* Medium vaultflat ------------------------------------------ 1260 stacks - 140.0 stacks/block
+* Large vaultflat ------------------------------------------- 1620 stacks - 147.3 stacks/block
 
 
