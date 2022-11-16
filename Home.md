@@ -94,10 +94,10 @@ As of November 2022, there is now a second vault car design with the storage int
 ![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
 
 ## Flatcars
-Allows for user customization of transport method. No stakes or extra glue are provided. Comes in sizes ranging from 3 blocks long to 13 blocks long. The only images are of the 3- and 7-block-long flatcars, as the other variants could be taken from existing freight car chassis.
+Allows for user customization of transport method. Comes in sizes ranging from 3 blocks long to 13 blocks long. On the 5-block and larger cars, some extra glue and endplanks are provided.
 
 ### Gallery
-![2022-09-20_10 03 49](https://user-images.githubusercontent.com/41384786/191281171-718d0741-494b-462d-a96b-fe2f55f49262.png)
+![2022-11-15_21 33 07](https://user-images.githubusercontent.com/41384786/202070096-a0f28d50-aa1b-4e7f-a288-8098e1b06a82.png)
 ![2022-09-20_10 03 57](https://user-images.githubusercontent.com/41384786/191281183-20994da7-eb4f-496b-b2af-fc5e2b23bfac.png)
 
 ## Carriages
