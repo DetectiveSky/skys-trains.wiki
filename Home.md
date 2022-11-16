@@ -91,9 +91,7 @@ Carries Items. Comes in three sizes: 5 blocks, 9 blocks, and 11 blocks. Unfortun
 As of November 2022, there is now a second vault car design with the storage interface embedded into the flatcar, to allow for unloading setups lower to the ground and to match a bit more with the plank cars and hopper car.
 
 ### Gallery
-![2022-09-20_10 01 13](https://user-images.githubusercontent.com/41384786/191281026-f70ec4d5-c94c-494f-921e-109d7a41d0f7.png)
-![2022-09-20_10 00 48](https://user-images.githubusercontent.com/41384786/191280966-289d2893-8b89-4884-839a-82bda8fca694.png)
-![2022-09-20_10 03 09](https://user-images.githubusercontent.com/41384786/191281074-de25e3bf-9126-463d-b2cb-2721d1c0d047.png)
+![2022-11-15_20 55 48](https://user-images.githubusercontent.com/41384786/202066948-df2888eb-59b7-40fd-96ca-295d1e01cc45.png)
 
 ![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
 
