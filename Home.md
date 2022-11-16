@@ -79,9 +79,7 @@ Each tram is more or less the same: 0-4-0, with some simple boards on the sides.
 So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank. As of November 2022 a second version with a low mounted interface (similar to the vault car alternates) have been added.
 
 ### Gallery
-![2022-09-20_10 01 03](https://user-images.githubusercontent.com/41384786/191280986-3c4b363f-a3dc-4a65-b4fb-f6f39ee2ed9d.png)
-![2022-09-20_10 00 32](https://user-images.githubusercontent.com/41384786/191280900-15f21338-04ee-462b-9a2e-b6ae9696bdda.png)
-![2022-09-20_10 03 24](https://user-images.githubusercontent.com/41384786/191281110-afb0d8df-85e1-4108-8d83-4ae70d4f4b9a.png)
+![2022-11-15_21 19 50](https://user-images.githubusercontent.com/41384786/202069983-199de528-c0e4-472a-b532-0c35b5f8d130.png)
 
 ![2022-11-15_18 46 19](https://user-images.githubusercontent.com/41384786/202053767-69c5bfec-7d14-414d-9207-f5c5c1c712b5.png)
 
