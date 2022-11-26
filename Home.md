@@ -26,7 +26,7 @@ I have done my best to make each loco "ambidextrous", placing driver's seats on 
 The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
 
 ### Beluga 4-2-0
-Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on coal.
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on fuel.
 
 ![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 
@@ -41,17 +41,17 @@ Essentially an early Beluga with a bunch of drills mounted to the back (note the
 ![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
 
 ### Killer Whale 4-4-0
-I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading coal.
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine.
 
 ![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
 
 ### Great Blue 4-6-0
-This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has three times the coal capacity of the other engines. In total, it has six bogies and is 22 blocks long.
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long.
 
 ![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
 
 ### Hammerhead Steam-Electric
-So named for its double ended design. Inspired by the SR Leader class.
+So named for its double ended design. Inspired by the SR Leader class. It can carry two barrels of fuel (or 54 stacks), the highest capcity-to-bogie ratio of the repo. 
 
 ![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
 ![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
@@ -124,7 +124,8 @@ Functions similar to the vault car, but allows for a more aesthetic train, at th
 ## Plank Cars
 Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
 
-The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers, while the 2-plank car contains only hoppers and a layer of empty space.
+The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers. 
+The 2-plank car contains hoppers on the bottom, and can be inserted with the top full of chests or otherwise empty.
 
 ### Gallery
 ![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
