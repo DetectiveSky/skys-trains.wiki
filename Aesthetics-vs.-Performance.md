@@ -15,6 +15,7 @@ In summary, the engines' weight and speed limits are as follows:
 * Porpoise ----- 6 bogies in tow, 25% speed
 * Dolphin ------ 3 bogies in tow, 50% speed
 * Beluga ------- 6 bogies in tow, 50% speed
+* Landshark ---- 2 bogies in tow, 10% speed (It is not meant to pull trains)
 * Killer Whale - 10 bogies in tow, 75% speed
 * Great Blue --- 14 bogies in tow, 100% speed
 * Hammerhead --- 14 bogies in tow, 50% speed
