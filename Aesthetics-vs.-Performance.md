@@ -7,11 +7,23 @@ Dolphin and Beluga, Crampton-type engines both, are best suited to light passeng
 As technology advances, the Killer Whale comes into play, allowing heavier freight and passenger trains, a do-it-all workhorse.
 Later on, the heaviest and fastest of trains are ideally reserved for a Ten-Wheeler like Big Blue, but where speed is less important than power, Hammerhead can take over, with its boxy design and brand-new electric bogies.
 
-In addition, the advantage of tank engines over tender engines on smaller lines is that there is no tender to get in the way: thus, they can pull trains going backwards. There is also precedent for passenger trains to be pulled one way and pushed in the other - so if you are not averse to making extra control blocks, you can set up push-pull services instead of laying down passing loops.
+In addition, the advantage of tank engines over tender engines on smaller lines is that there is no tender to get in the way: thus, they can pull trains going backwards. There is also precedent for passenger trains to be pulled one way and pushed in the other - so if you are not averse to making extra control blocks, you can set up push-pull services instead of laying down turning loops.
+
+In summary, the engines' weight and speed limits are as follows:
+
+* Trams -------- 3 bogies in tow, 25% speed
+* Porpoise ----- 6 bogies in tow, 25% speed
+* Dolphin ------ 3 bogies in tow, 50% speed
+* Beluga ------- 6 bogies in tow, 50% speed
+* Killer Whale - 10 bogies in tow, 75% speed
+* Great Blue --- 14 bogies in tow, 100% speed
+* Hammerhead --- 14 bogies in tow, 50% speed
+
+It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue and Hammerhead can be increased to match.
 
 ## Choosing Freight Cars
 
-When choosing the freight cars to assign to a train, it is most important to consider what it might be carrying: Unfortunately, Create trains will consume fuel from their consist to speed up the train, so if it can be used to fuel a furnace, it needs to be stored in vaults - meaning 1-planks or boxcars or even vaultflats. Other than this, it is important to consider real railways and their solutions: Most particulates are ideally carried in hoppers or plank cars, large articles like logs are carried on flatcars with stakes, and boxcars are typically used more for palettes of finished goods. However, boxcars used like hoppers are not unheard of. In addition, it is a good idea to mix up the consist wherever possible - using only one car can get boring to look at!
+When choosing the freight cars to assign to a train, it is most important to consider what it might be carrying: Unfortunately, Create trains will consume fuel from their consist to speed up the train, so if it can be used to fuel a furnace, it needs to be stored in vaults - meaning 1-planks or boxcars or even vaultflats. Other than this, it is important to consider real railways and their solutions: Most particulates are ideally carried in hoppers or plank cars, large articles like logs are carried on flatcars with stakes, and boxcars are typically used more for palettes of finished goods. However, boxcars used like hoppers are not unheard of. In addition, it is a good idea to mix up the consist wherever possible - using only one car can get boring to look at! That being said...
 
 ## Capacities and Freight Density
 
@@ -34,5 +46,3 @@ For those looking to optimize their railways, I will post below a small list of 
 * 2-plank with vault ----------------------------------------- 910 stacks - 130.0 stacks/block
 * Medium vaultflat ------------------------------------------ 1260 stacks - 140.0 stacks/block
 * Large vaultflat ------------------------------------------- 1620 stacks - 147.3 stacks/block
-
-
