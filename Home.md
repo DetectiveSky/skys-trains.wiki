@@ -125,7 +125,7 @@ Functions similar to the vault car, but allows for a more aesthetic train, at th
 Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
 
 The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers. 
-The 2-plank car contains hoppers on the bottom, and can be inserted with the top full of chests, with the hoppers mostly removed and replaced with a 5x3x3 Item Vault, or otherwise empty.
+The 2-plank car contains hoppers on the bottom, and can be built with the top full of chests, with the hoppers mostly removed and replaced with a 5x3x3 Item Vault, or with only the lower row of hoppers. It should be noted that the vault prefab is the only car to mix vaulted and unvaulted inventory space.
 
 ### Gallery
 ![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
