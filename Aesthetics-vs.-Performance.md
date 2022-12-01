@@ -18,7 +18,7 @@ In summary, the engines' weight and speed limits are as follows:
 * Landshark ---- 2 bogies in tow, 10% speed (It is not meant to pull trains)
 * Killer Whale - 10 bogies in tow, 75% speed
 * Great Blue --- 14 bogies in tow, 100% speed
-* Hammerhead --- 14 bogies in tow, 50% speed
+* Hammerhead --- 18 bogies in tow, 50% speed
 
 It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue and Hammerhead can be increased to match.
 
