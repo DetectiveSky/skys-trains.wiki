@@ -61,6 +61,12 @@ I wanted to make a little shunter to go with Dolphin - it's essentially Dolphin 
 
 ![2022-11-10_09 57 46](https://user-images.githubusercontent.com/41384786/201130398-02ebcb4a-4d23-46f5-9cf2-121ba53f0534.png)
 
+### UK Ten Wheeler
+Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender.
+
+![2023-01-01_23 15 00](https://user-images.githubusercontent.com/41384786/210195513-7a5746a0-e3a4-4a06-a5aa-d73ea2e2309e.png)
+![2023-01-01_23 27 13](https://user-images.githubusercontent.com/41384786/210195515-b8207ffe-8ca1-4194-9d65-c93f054af165.png)
+
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
 
