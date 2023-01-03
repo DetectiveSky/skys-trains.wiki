@@ -62,10 +62,15 @@ I wanted to make a little shunter to go with Dolphin - it's essentially Dolphin 
 ![2022-11-10_09 57 46](https://user-images.githubusercontent.com/41384786/201130398-02ebcb4a-4d23-46f5-9cf2-121ba53f0534.png)
 
 ### UK Ten Wheeler
-Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender.
+Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender. It comes in red, green, and blue, too. Note it loads coal from an unorthodox spot - above the rear of the tender - but it holds 3 barrels of the stuff.
 
-![2023-01-01_23 15 00](https://user-images.githubusercontent.com/41384786/210195513-7a5746a0-e3a4-4a06-a5aa-d73ea2e2309e.png)
-![2023-01-01_23 27 13](https://user-images.githubusercontent.com/41384786/210195515-b8207ffe-8ca1-4194-9d65-c93f054af165.png)
+![2023-01-02_19 45 20](https://user-images.githubusercontent.com/41384786/210302138-e1726d16-aff2-4570-b84a-717b09bd47e4.png)
+![2023-01-02_19 45 34](https://user-images.githubusercontent.com/41384786/210302143-a949280f-2c66-4191-ab77-85e2cbce7a89.png)
+
+### UK American "Sting"
+So named for the singer of "Englishman in New York". It's the UK Ten Wheeler but smaller. The tender loads in a similar manner to the Ten Wheeler, but only holds one barrel of coal.
+
+![2023-01-02_23 45 12](https://user-images.githubusercontent.com/41384786/210302115-338a474d-5bad-48e1-8861-82f2b9bad2dc.png)
 
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
