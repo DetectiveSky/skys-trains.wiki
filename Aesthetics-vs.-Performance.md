@@ -11,14 +11,16 @@ In addition, the advantage of tank engines over tender engines on smaller lines 
 
 In summary, the engines' weight and speed limits are as follows:
 
-* Trams -------- 3 bogies in tow, 25% speed
-* Porpoise ----- 6 bogies in tow, 25% speed
-* Dolphin ------ 3 bogies in tow, 50% speed
-* Beluga ------- 6 bogies in tow, 50% speed
-* Landshark ---- 2 bogies in tow, 10% speed (It is not meant to pull trains)
-* Killer Whale - 10 bogies in tow, 75% speed
-* Great Blue --- 14 bogies in tow, 100% speed
-* Hammerhead --- 18 bogies in tow, 50% speed
+* Trams ---------- 3 bogies in tow, 25% speed
+* Porpoise ------- 6 bogies in tow, 25% speed
+* Dolphin -------- 3 bogies in tow, 50% speed
+* Beluga --------- 6 bogies in tow, 50% speed
+* Landshark ------ 2 bogies in tow, 10% speed (It is not meant to pull trains)
+* Killer Whale --- 10 bogies in tow, 75% speed
+* UK American ---- 10 bogies in tow, 75% speed
+* Great Blue ----- 14 bogies in tow, 100% speed
+* UK Ten Wheeler - 14 bogies in tow, 100% speed
+* Hammerhead ----- 18 bogies in tow, 50% speed
 
 It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue and Hammerhead can be increased to match.
 
@@ -43,6 +45,7 @@ For those looking to optimize their railways, I will post below a small list of 
 * Small vaultflat/vault tram --------------------------------- 540 stacks - 77.14 stacks/block
 * Large stakeflat with barrels ------------------------------- 567 stacks - 63.00 stacks/block
 * Bogie boxcar with vaults ----------------------------------- 640 stacks - 58.18 stacks/block
+* GWR Parcel Van, Version 1 ---------------------------------- 720 stacks - 65.45 stacks/block
 * Bogie boxcar with barrels ---------------------------------- 864 stacks - 78.55 stacks/block
 * 2-plank with vault ----------------------------------------- 910 stacks - 130.0 stacks/block
 * Medium vaultflat ------------------------------------------ 1260 stacks - 140.0 stacks/block
