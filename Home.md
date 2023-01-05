@@ -83,31 +83,3 @@ Each tram is more or less the same: 0-4-0, with some simple boards on the sides.
 ![2022-09-20_10 02 38](https://user-images.githubusercontent.com/41384786/191280521-ef223d4b-6835-437e-a169-eda76d3fd8d9.png)
 ![2022-09-20_10 03 34](https://user-images.githubusercontent.com/41384786/191280585-56b6e38d-d550-41d8-aed8-fda9e2f0546c.png)
 ![2022-09-20_10 03 41](https://user-images.githubusercontent.com/41384786/191280611-adb3b975-12fc-4563-af6a-5e972544a41f.png)
-
-
-
-
-
-## GWR Carriages
-The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
-
-Antique 1st class, open table carriage and compartment carriage seat 8 (4 per compartment), antique 2nd class and 3rd class seat 12 (3 per row), open carriage seats 10 (2 per row), open mass carriage seats 18 (9 per column).
-
-### Gallery: Antique Carriages
-![2023-01-05_01 19 56](https://user-images.githubusercontent.com/41384786/210716320-fb5e5309-2a56-4f7c-a9fd-fd073624af9e.png)
-![2023-01-05_01 20 11](https://user-images.githubusercontent.com/41384786/210716327-e3f450b8-f529-4078-a525-75737bd66c04.png)
-![2023-01-05_01 20 30](https://user-images.githubusercontent.com/41384786/210716331-3ed778a2-a31d-46fc-9c1b-46505464cbb8.png)
-
-### Gallery: Bogie Carriages
-![2023-01-05_17 34 35](https://user-images.githubusercontent.com/41384786/210893615-72b59dbd-9dd6-44b9-9b83-0e011d62115d.png)
-![2023-01-05_17 34 48](https://user-images.githubusercontent.com/41384786/210893623-fb15013d-1f04-4dd1-ae0f-0ec59929e568.png)
-![2023-01-05_17 35 05](https://user-images.githubusercontent.com/41384786/210893628-159cecfc-778b-4ac8-8433-708582448e26.png)
-![2023-01-05_17 36 35](https://user-images.githubusercontent.com/41384786/210893630-e9a7664c-0d77-43bb-a831-0e1a1c1c7766.png)
-![2023-01-05_17 36 53](https://user-images.githubusercontent.com/41384786/210893631-0b6ee058-ef48-423f-9ee1-66739b8656ab.png)
-![2023-01-05_17 37 01](https://user-images.githubusercontent.com/41384786/210893632-5d4f6aac-ed92-48e0-bd31-ec0321cc3ca2.png)
-![2023-01-05_17 37 33](https://user-images.githubusercontent.com/41384786/210893633-11cc6fee-b8bf-49a8-ad9e-da51a2421140.png)
-
-## GWR Parcel Van
-While reading up on the GWR's old coaches, I decided to make a small parcel van for freight transport within passenger trains. Interfaces are above the doors, it's not equipped with corridors, and it uses vaults to prevent anything from happening to the cargo. I might make a second version (since this one was made without any reference images, just the general style of the GWR antique carriages).
-
-![2023-01-05_17 34 14](https://user-images.githubusercontent.com/41384786/210894178-db5cc3ff-47c6-4245-8bf2-cd76c8216828.png)
