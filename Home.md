@@ -166,4 +166,3 @@ Antique 1st class, open table carriage and compartment carriage seat 8 (4 per co
 ![2023-01-05_01 19 56](https://user-images.githubusercontent.com/41384786/210716320-fb5e5309-2a56-4f7c-a9fd-fd073624af9e.png)
 ![2023-01-05_01 20 11](https://user-images.githubusercontent.com/41384786/210716327-e3f450b8-f529-4078-a525-75737bd66c04.png)
 ![2023-01-05_01 20 30](https://user-images.githubusercontent.com/41384786/210716331-3ed778a2-a31d-46fc-9c1b-46505464cbb8.png)
-![2023-01-04_21 21 29](https://user-images.githubusercontent.com/41384786/210716343-8c874562-9442-4c92-af76-fe8a00b67351.png)
