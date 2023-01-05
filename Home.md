@@ -7,6 +7,7 @@ This repo is a collection of structure files designed with Create 0.5 in Minecra
 All vehicles in this repo are made with a width of 3 blocks + 2 trapdoors in mind - mechanically, this is a loading gauge of 5 blocks, though in practice it's closer to 4 blocks with a weird offset.
 
 All cargo loading is aligned to the same height of 4 blocks above the cargo bed (but note this has been deviated from since it has been written). Additionally, each freight car and cargo tram has its own loading/unloading interface. Use of a single interface for the whole train is something I'm not sure is possible yet.
+Note the GWR and UK engines and rolling stock have not been built to this standard - use at your own risk!
 
 Platforms would ideally be set 1 or 2 blocks aboveground: each vehicle in this repo has its "deck" level with the tops of its bogies.
 
