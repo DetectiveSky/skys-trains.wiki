@@ -50,3 +50,14 @@ For those looking to optimize their railways, I will post below a small list of 
 * 2-plank with vault ----------------------------------------- 910 stacks - 130.0 stacks/block
 * Medium vaultflat ------------------------------------------ 1260 stacks - 140.0 stacks/block
 * Large vaultflat ------------------------------------------- 1620 stacks - 147.3 stacks/block
+
+And for the passenger cars...
+
+* 5-block carriage --------------------------------------- 4 seats - 0.80 seats/block
+* 9-block carriage -------------------------------------- 10 seats - 0.90 seats/block
+* Passenger tram ----------------------------------------- 8 seats - 1.00 seats/block
+* GWR Antique Second Class/GWR Antique Third Class ------ 12 seats - 1.20 seats/block
+* GWR Antique First Class -------------------------------- 8 seats - 0.89 seats/block
+* GWR Open Carriage ------------------------------------- 10 seats - 0.66 seats/block
+* GWR Mass Open Carriage -------------------------------- 18 seats - 1.20 seats/block
+* GWR Compartment Carriage/GWR Open Carriage with Tables - 8 seats - 0.53 seats/block
