@@ -158,7 +158,7 @@ Again, these are more aesthetically oriented, but with this many barrels they're
 ![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
 
 ## GWR Carriages
-The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come both with a clearstory and without.
+The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
 
 Antique 1st class, open table carriage and compartment carriage seat 8 (4 per compartment), antique 2nd class and 3rd class seat 12 (3 per row), open carriage seats 10 (2 per row), open mass carriage seats 18 (9 per column).
 
