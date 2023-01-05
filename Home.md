@@ -86,41 +86,7 @@ Each tram is more or less the same: 0-4-0, with some simple boards on the sides.
 
 
 
-## Boxcars
-Functions similar to the vault car, but allows for a more aesthetic train, at the cost of storage space. Comes in two-axle and four-axle variants, measuring 7 and 11 blocks each, with two different variants, one with barrels, one with Item Vaults.
 
-### Gallery
-![2022-11-09_11 10 25](https://user-images.githubusercontent.com/41384786/200889037-71048c0f-ee4b-4b2d-908a-0a19dc4b652d.png)
-![2022-11-09_11 10 15](https://user-images.githubusercontent.com/41384786/200889060-00922c9b-7c5f-4aa4-87f4-3a52dc87f60a.png)
-![2022-11-09_11 11 19](https://user-images.githubusercontent.com/41384786/200889153-8c11902a-f50c-45a8-bd0d-83e765c6a68e.png)
-![2022-11-09_11 11 35](https://user-images.githubusercontent.com/41384786/200889155-aade0f6d-57ee-4183-85a6-9d8f7a8e8d16.png)
-![2022-11-09_11 21 47](https://user-images.githubusercontent.com/41384786/200889200-4df5c1f2-bb68-47b9-a556-ca1571c94856.png)
-![2022-11-09_11 22 02](https://user-images.githubusercontent.com/41384786/200889205-839e6ace-edc4-479b-a4aa-9c94ee4bccb4.png)
-
-## Plank Cars
-Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
-
-The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers. 
-The 2-plank car contains hoppers on the bottom, and can be built with the top full of chests, with the hoppers mostly removed and replaced with a 5x3x3 Item Vault, or with only the lower row of hoppers. It should be noted that the vault prefab is the only car to mix vaulted and unvaulted inventory space.
-
-### Gallery
-![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
-![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
-![2022-11-09_22 17 29](https://user-images.githubusercontent.com/41384786/200993761-9bc7a707-6da4-4dcc-bb31-e394e4309ff3.png)
-
-![2022-11-09_22 11 24](https://user-images.githubusercontent.com/41384786/200993774-bab867d0-957b-42f1-b553-85d269e551ad.png)
-
-## Hopper
-Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
-
-### Gallery
-![2022-11-09_11 11 06](https://user-images.githubusercontent.com/41384786/200890769-869d740e-a87c-4b86-ae44-70314be207ba.png)
-
-## Stakeflats
-Again, these are more aesthetically oriented, but with this many barrels they're able to contend with the vaultflats.
-
-### Gallery
-![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
 
 ## GWR Carriages
 The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
