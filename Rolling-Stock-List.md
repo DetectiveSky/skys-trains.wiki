@@ -87,6 +87,11 @@ Antique 1st class, open table carriage and compartment carriage seat 8 (4 per co
 ![2023-01-05_17 37 33](https://user-images.githubusercontent.com/41384786/210893633-11cc6fee-b8bf-49a8-ad9e-da51a2421140.png)
 
 # GWR Parcel Van
-While reading up on the GWR's old coaches, I decided to make a small parcel van for freight transport within passenger trains. Interfaces are above the doors, it's not equipped with corridors, and it uses vaults to prevent anything from happening to the cargo. I might make a second version (since this one was made without any reference images, just the general style of the GWR antique carriages).
+While reading up on the GWR's old coaches, I decided to make a small parcel van for freight transport within passenger trains. Interfaces are above the doors, it's not equipped with corridors, and it uses vaults to prevent anything from happening to the cargo. 
 
+The second version is a refurbished open carriage, and will fit in better with the bogie carriages. The interfaces for this one are on the ends of the carriage beside the side doors.
+
+### Gallery
 ![2023-01-05_17 34 14](https://user-images.githubusercontent.com/41384786/210894178-db5cc3ff-47c6-4245-8bf2-cd76c8216828.png)
+![2023-01-06_00 12 43](https://user-images.githubusercontent.com/41384786/210937982-ca2b3804-55f1-4779-8cda-7e6d9af37781.png)
+![2023-01-06_00 12 56](https://user-images.githubusercontent.com/41384786/210937986-2b8aa322-c138-4b38-a366-1d3bf8ccb11c.png)
