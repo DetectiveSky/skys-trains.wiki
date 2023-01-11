@@ -74,7 +74,10 @@ So named for the singer of "Englishman in New York". It's the UK Ten Wheeler but
 ![2023-01-02_23 45 12](https://user-images.githubusercontent.com/41384786/210302115-338a474d-5bad-48e1-8861-82f2b9bad2dc.png)
 
 ### UK Six Coupled 0-6-0
-After making the UK American, I realized I could easily make it into an 0-6-0 as was somewhat common in England. It's functionally identical but has no smoke deflectors.
+After making the UK American, I realized I could easily make it into an 0-6-0 as was somewhat common in England. It's functionally identical to the American but has no smoke deflectors.
+
+![2023-01-11_12 43 28](https://user-images.githubusercontent.com/41384786/211879403-b05726b7-391c-4663-90dc-346ac2edbee9.png)
+![2023-01-11_12 43 41](https://user-images.githubusercontent.com/41384786/211879409-c6f0d7b1-8449-4d17-9628-d321148cfd41.png)
 
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
