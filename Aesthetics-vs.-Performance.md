@@ -18,6 +18,7 @@ In summary, the engines' weight and speed limits are as follows:
 * Landshark ------ 2 bogies in tow, 10% speed (It is not meant to pull trains)
 * Killer Whale --- 10 bogies in tow, 75% speed
 * UK American ---- 10 bogies in tow, 75% speed
+* UK Six Coupled - 14 bogies in tow, 50% speed
 * Great Blue ----- 14 bogies in tow, 100% speed
 * UK Ten Wheeler - 14 bogies in tow, 100% speed
 * Hammerhead ----- 18 bogies in tow, 50% speed
@@ -45,6 +46,7 @@ For those looking to optimize their railways, I will post below a small list of 
 * Small vaultflat/vault tram --------------------------------- 540 stacks - 77.14 stacks/block
 * Large stakeflat with barrels ------------------------------- 567 stacks - 63.00 stacks/block
 * Bogie boxcar with vaults ----------------------------------- 640 stacks - 58.18 stacks/block
+* GWR Parcel Van, Version 2 ---------------------------------- 720 stacks - 48.00 stacks/block
 * GWR Parcel Van, Version 1 ---------------------------------- 720 stacks - 65.45 stacks/block
 * Bogie boxcar with barrels ---------------------------------- 864 stacks - 78.55 stacks/block
 * 2-plank with vault ----------------------------------------- 910 stacks - 130.0 stacks/block
