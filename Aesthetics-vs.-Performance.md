@@ -35,9 +35,9 @@ For those looking to optimize their railways, I will post below a small list of 
 
 * 1-plank with hoppers ---------------------------------------- 75 stacks - 10.71 stacks/block
 * 2-plank ----------------------------------------------------- 85 stacks - 12.14 stacks/block
-* Bogie hopper ----------------------------------------------- 140 stacks - 12.73 stacks/block
 * Flatbed tram with 8 barrels -------------------------------- 216 stacks - 30.86 stacks/block
 * Small stakeflat with barrels ------------------------------- 243 stacks - 48.60 stacks/block
+* Bogie hopper ----------------------------------------------- 294 stacks - 26.73 stacks/block
 * 1-plank with vaults ---------------------------------------- 300 stacks - 42.86 stacks/block
 * Boxcar with vaults ----------------------------------------- 320 stacks - 45.71 stacks/block
 * 1-plank with barrels/chests/medium stakeflat with barrels -- 405 stacks - 57.86 stacks/block
