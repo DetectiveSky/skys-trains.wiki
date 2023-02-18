@@ -95,3 +95,6 @@ The second version is a refurbished open carriage, and will fit in better with t
 ![2023-01-05_17 34 14](https://user-images.githubusercontent.com/41384786/210894178-db5cc3ff-47c6-4245-8bf2-cd76c8216828.png)
 ![2023-01-06_00 12 43](https://user-images.githubusercontent.com/41384786/210937982-ca2b3804-55f1-4779-8cda-7e6d9af37781.png)
 ![2023-01-06_00 12 56](https://user-images.githubusercontent.com/41384786/210937986-2b8aa322-c138-4b38-a366-1d3bf8ccb11c.png)
+
+# GWR Works Van
+I modified a GWR coach to hold a decent sized vault and a pair of seats, intended for use with the Landshark.
