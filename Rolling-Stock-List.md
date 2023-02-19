@@ -96,5 +96,11 @@ The second version is a refurbished open carriage, and will fit in better with t
 ![2023-01-06_00 12 43](https://user-images.githubusercontent.com/41384786/210937982-ca2b3804-55f1-4779-8cda-7e6d9af37781.png)
 ![2023-01-06_00 12 56](https://user-images.githubusercontent.com/41384786/210937986-2b8aa322-c138-4b38-a366-1d3bf8ccb11c.png)
 
-# GWR Works Van
-I modified a GWR coach to hold a decent sized vault and a pair of seats, intended for use with the Landshark.
+# GWR Works Carriage
+I modified a GWR coach to hold a decent sized vault and a pair of seats, intended for use with the Landshark or the standalone tunnel bore.
+
+# Snowplow
+For clearing the tracks of mobs. It isn't a locomotive but is intended to be attached to the front of a train.
+
+# Standalone Tunnel Bore
+A flatcar with a vault and tunnel bore. It requires some drills to be added along the bottom but can otherwise just be placed at the front of a works train and sent along.
