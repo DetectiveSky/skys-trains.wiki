@@ -79,6 +79,18 @@ After making the UK American, I realized I could easily make it into an 0-6-0 as
 ![2023-01-11_12 43 28](https://user-images.githubusercontent.com/41384786/211879403-b05726b7-391c-4663-90dc-346ac2edbee9.png)
 ![2023-01-11_12 43 41](https://user-images.githubusercontent.com/41384786/211879409-c6f0d7b1-8449-4d17-9628-d321148cfd41.png)
 
+### UK 0-4-4T
+I had some inspiration to make an 0-4-4 tank engine. Note that it would realistically run bunker first - and also that it has 1 barrel of coal space, loading from above the rear. It's even got two control blocks to allow mobs to drive it in either direction. Fair warning, the floor might act weird.
+
+![2023-02-19_17 34 31](https://user-images.githubusercontent.com/41384786/219980386-7d605d59-18ec-4847-bf0d-c6774c7f533b.png)
+![2023-02-19_17 43 40](https://user-images.githubusercontent.com/41384786/219980391-702b684b-8dbb-4f26-a346-d922840ccce2.png)
+
+### UK Six Coupled Tank 0-6-0T
+It's the 0-4-4 but with the rear bogie replaced with an extra set of drivers.
+
+![2023-02-19_17 37 34](https://user-images.githubusercontent.com/41384786/219980481-c7c287a7-5e36-4e06-a581-9564267eae07.png)
+![2023-02-19_17 44 23](https://user-images.githubusercontent.com/41384786/219980482-6b132fd3-908f-4e3c-a84c-244e31f3b244.png)
+
 ## Trams
 The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
 
