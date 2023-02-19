@@ -11,17 +11,19 @@ In addition, the advantage of tank engines over tender engines on smaller lines 
 
 In summary, the engines' weight and speed limits are as follows:
 
-* Trams ---------- 3 bogies in tow, 25% speed
-* Porpoise ------- 6 bogies in tow, 25% speed
-* Dolphin -------- 3 bogies in tow, 50% speed
-* Beluga --------- 6 bogies in tow, 50% speed
-* Landshark ------ 2 bogies in tow, 10% speed (It is not meant to pull trains)
-* Killer Whale --- 10 bogies in tow, 75% speed
-* UK American ---- 10 bogies in tow, 75% speed
-* UK Six Coupled - 14 bogies in tow, 50% speed
-* Great Blue ----- 14 bogies in tow, 100% speed
-* UK Ten Wheeler - 14 bogies in tow, 100% speed
-* Hammerhead ----- 18 bogies in tow, 50% speed
+* Trams --------------- 3 bogies in tow, 25% speed
+* Porpoise ------------ 6 bogies in tow, 25% speed
+* Dolphin ------------- 3 bogies in tow, 50% speed
+* Beluga -------------- 6 bogies in tow, 50% speed
+* Landshark ----------- 2 bogies in tow, 10% speed (It is not meant to pull trains)
+* Killer Whale -------- 10 bogies in tow, 75% speed
+* UK American --------- 10 bogies in tow, 75% speed
+* UK 0-4-4T ----------- 10 bogies in tow, 75% speed
+* UK Six Coupled ------ 14 bogies in tow, 50% speed
+* UK Six Coupled Tank - 14 bogies in tow, 50% speed
+* Great Blue ---------- 14 bogies in tow, 100% speed
+* UK Ten Wheeler ------ 14 bogies in tow, 100% speed
+* Hammerhead ---------- 18 bogies in tow, 50% speed
 
 It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue and Hammerhead can be increased to match.
 
