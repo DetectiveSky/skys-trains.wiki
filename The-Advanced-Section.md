@@ -1,4 +1,37 @@
 The "Advanced" section of the repo is meant as a warning that addons to Create are required - Extended Bogies, [Steam & Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails), and [Things & Misc](https://www.curseforge.com/minecraft/mc-mods/create-misc-and-things). Given the experimental nature of Extended Bogies, bugs may be present, so proceed with caution.
 
-That being said - allow me to go over the different engines you can expect!
+That being said - allow me to go over the different engines you can use!
+
+* Engines
+** Narwhal 0-6-0T
+The Narwhal is an initial experiment with Extended Bogies, an 0-6-0T shunter. Named for the long, prominent funnel.
+
+![2023-03-06_22 21 22](https://user-images.githubusercontent.com/41384786/223327241-1831261a-54da-42d0-b9cb-fd8231e68801.png)
+
+** Great White 4-6-0
+An experiment with using Extended Bogies to miniaturize the Great Blue.
+
+![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
+
+** Iceberg 0-6-2T
+Named for the blocky shape.
+
+![2023-03-06_22 54 50](https://user-images.githubusercontent.com/41384786/223327282-bad3988d-ced6-46e8-af95-de21d070933f.png)
+
+** Salmon 4-4-2
+My first engine that uses unlinked bogies.
+
+![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
+
+** Small Fry 0-4-0T
+After finding the 0-4-0 bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
+
+![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
+
+** UK Mogul
+Used as a prototype for another engine I won't be publishing here.
+
+![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
+
+* Aesthetics vs. Performance Advanced
 
