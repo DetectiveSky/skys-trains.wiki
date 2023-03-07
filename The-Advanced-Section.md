@@ -38,7 +38,7 @@ Used as a prototype for another engine I won't be publishing here.
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
 
 * Narwhal ----- 19 bogies in tow, 50% speed
-* Great White - 17 bogies in tow, 100% speed
+* Great White - 16 bogies in tow, 100% speed
 * Iceberg ----- 18 bogies in tow, 75% speed
 * Salmon ------ 10 bogies in tow, 100% speed
 * Small Fry ---- 6 bogies in tow, 25% speed
