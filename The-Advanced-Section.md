@@ -28,6 +28,11 @@ After finding the 0-4-0 bogie, I wanted to see how small I could make an engine.
 
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
+## Barracuda 4-6-2
+I've always loved Pacifics, and it was only a matter of time before I made one.
+
+![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
+
 ## UK Mogul
 Used as a prototype for another engine I won't be publishing here.
 
@@ -42,4 +47,5 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * Iceberg ----- 18 bogies in tow, 75% speed
 * Salmon ------ 10 bogies in tow, 100% speed
 * Small Fry ---- 6 bogies in tow, 25% speed
+* Barracuda --- 15 bogies in tow, 100% speed
 * UK Mogul ---- 17 bogies in tow, 75% speed
