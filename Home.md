@@ -6,9 +6,6 @@ This repo is a collection of structure files designed with Create 0.5 in Minecra
 ## General information
 All vehicles in this repo are made with a width of 3 blocks + 2 trapdoors in mind - mechanically, this is a loading gauge of 5 blocks, though in practice it's closer to 4 blocks with a weird offset.
 
-All cargo loading is aligned to the same height of 4 blocks above the cargo bed (but note this has been deviated from since it has been written). Additionally, each freight car and cargo tram has its own loading/unloading interface. Use of a single interface for the whole train is something I'm not sure is possible yet.
-Note the GWR and UK engines and rolling stock have not been built to this standard - use at your own risk!
-
 Platforms would ideally be set 1 or 2 blocks aboveground: each vehicle in this repo has its "deck" level with the tops of its bogies.
 
 Apologies for any suboptimal superglue use when loading from Creative; I made the first few of these when I wasn't sure how 0.5 superglue worked, and even after I'd learned there was a lot of rolling stock duplicating going on; enough to say "eh, not sure it's worth the effort".
@@ -20,8 +17,6 @@ The idea is that one makes a schematic of the train stuff they want to use, feed
 # Locomotives
 
 The locomotives in this repo fall into two broad categories: Engines and Trams.
-
-I have done my best to make each loco "ambidextrous", placing driver's seats on each side, but this has had the effect that the user will need to make some small modifications to allow the trains to be driven by mobs or Blaze Burners. Apologies, both for the inconvenience and for the surplus of seats this may create.
 
 ## Engines
 The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
