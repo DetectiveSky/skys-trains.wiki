@@ -16,6 +16,7 @@ In summary, the engines' weight and speed limits are as follows:
 * Dolphin ------------- 3 bogies in tow, 50% speed
 * Beluga -------------- 6 bogies in tow, 50% speed
 * Landshark ----------- 2 bogies in tow, 10% speed (It is not meant to pull trains)
+* Manatee ------------- 10 bogies in tow, 25% speed
 * Killer Whale -------- 10 bogies in tow, 75% speed
 * UK American --------- 10 bogies in tow, 75% speed
 * UK 0-4-4T ----------- 10 bogies in tow, 75% speed
@@ -25,7 +26,7 @@ In summary, the engines' weight and speed limits are as follows:
 * UK Ten Wheeler ------ 14 bogies in tow, 100% speed
 * Hammerhead ---------- 18 bogies in tow, 50% speed
 
-It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue and Hammerhead can be increased to match.
+It should be noted that this is relative to the vanilla Create bogie limit (20 bogies). If that increases, the weight limits of Great Blue, Hammerhead, and UK Ten Wheeler can be increased to match.
 
 ## Choosing Freight Cars
 
