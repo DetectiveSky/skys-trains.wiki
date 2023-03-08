@@ -24,7 +24,7 @@ Create makes iron renewable far, far more easily, and its primary use is to buil
 
 ## Cheap Glass
 
-While this is a rather dull and easy milestone, it is important for the development of the Hammerhead, as it requires a lot of glass for its two windshields.
+While this is a rather dull and easy milestone, it is important for the development of the Hammerhead, as it requires a lot of glass for its two windshields. It's also useful for the installation of cabs.
 
 ## Cheap Wool
 
