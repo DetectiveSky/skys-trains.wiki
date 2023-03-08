@@ -69,6 +69,9 @@ I decided to make a tender version of Porpoise, like Beluga and Dolphin. There's
 ### Dugong 0-6-0
 Much like Manatee, but the counterpart of the Killer Whale. Also comes with a cab.
 
+![2023-03-08_14 35 29](https://user-images.githubusercontent.com/41384786/223825598-2644f53c-5d55-4049-bef5-2f0ca06b3e11.png)
+![2023-03-08_14 33 14](https://user-images.githubusercontent.com/41384786/223825622-8f033dba-0c73-4825-8ba5-c5c7469fda7c.png)
+
 ### UK Ten Wheeler 4-6-0
 Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender. It comes in red, green, and blue, too. Note it loads coal from an unorthodox spot - above the rear of the tender - but it holds 3 barrels of the stuff.
 
