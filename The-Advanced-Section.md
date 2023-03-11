@@ -9,9 +9,10 @@ The Narwhal is an initial experiment with Extended Bogies, an 0-6-0T shunter. Na
 ![2023-03-06_22 21 22](https://user-images.githubusercontent.com/41384786/223327241-1831261a-54da-42d0-b9cb-fd8231e68801.png)
 
 ## Great White 4-6-0
-An experiment with using Extended Bogies to miniaturize the Great Blue.
+An experiment with using Extended Bogies to miniaturize the Great Blue. Also comes with a cab variant.
 
 ![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
+![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
 
 ## Iceberg 0-6-2T
 Named for the blocky shape.
@@ -19,9 +20,10 @@ Named for the blocky shape.
 ![2023-03-06_22 54 50](https://user-images.githubusercontent.com/41384786/223327282-bad3988d-ced6-46e8-af95-de21d070933f.png)
 
 ## Salmon 4-4-2
-My first engine that uses unlinked bogies.
+My first engine that uses unlinked bogies. Also comes with a cab variant.
 
 ![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
+![2023-03-11_15 57 08](https://user-images.githubusercontent.com/41384786/224511387-50d64c5d-eeae-485b-9c6c-176490818f9c.png)
 
 ## Small Fry 0-4-0T
 After finding the 0-4-0 bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
@@ -29,9 +31,10 @@ After finding the 0-4-0 bogie, I wanted to see how small I could make an engine.
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
 ## Barracuda 4-6-2
-I've always loved Pacifics, and it was only a matter of time before I made one.
+I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
 
 ![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
+![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
 
 ## UK Mogul
 Used as a prototype for another engine I won't be publishing here.
