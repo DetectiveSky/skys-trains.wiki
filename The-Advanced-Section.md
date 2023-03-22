@@ -36,6 +36,12 @@ I've always loved Pacifics, and it was only a matter of time before I made one. 
 ![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
 ![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
 
+## Squid 4-4-0
+I'm starting to run out of names, if you can't tell. This is essentially an Extended Bogies version of Killer Whale.
+
+![2023-03-22_19 06 23](https://user-images.githubusercontent.com/41384786/227060043-31a5a302-c3cd-407a-825f-51ca0bfd5cd8.png)
+![2023-03-22_19 08 32](https://user-images.githubusercontent.com/41384786/227060050-28caf186-713f-4cb0-9640-5fccd8e06f17.png)
+
 ## UK Mogul
 Used as a prototype for another engine I won't be publishing here.
 
