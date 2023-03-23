@@ -62,7 +62,7 @@ Unlike the vanilla version, it only comes in blue.
 
 Pic TBA
 
-## UK Six Coupled Tank Advanced 0-6-0T
+## UK Sixcoupled Tank Advanced 0-6-0T
 Unlike the vanilla version, it only comes in blue.
 
 Pic TBA
