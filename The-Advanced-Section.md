@@ -47,15 +47,39 @@ Used as a prototype for another engine I won't be publishing here.
 
 ![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
 
+## UK Tenwheeler Advanced 4-6-0
+Unlike the vanilla version, it only comes in blue.
+
+Pic TBA
+
+## UK American Advanced 4-4-0
+Unlike the vanilla version, it only comes in blue.
+
+Pic TBA
+
+## UK 0-4-4 Advanced 0-4-4T
+Unlike the vanilla version, it only comes in blue.
+
+Pic TBA
+
+## UK Six Coupled Tank Advanced 0-6-0T
+Unlike the vanilla version, it only comes in blue.
+
+Pic TBA
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
 
-* Narwhal ----- 19 bogies in tow, 50% speed
-* Great White - 16 bogies in tow, 100% speed
-* Iceberg ----- 18 bogies in tow, 75% speed
-* Salmon ------ 10 bogies in tow, 100% speed
-* Small Fry ---- 6 bogies in tow, 25% speed
-* Barracuda --- 15 bogies in tow, 100% speed
-* Squid ------- 10 bogies in tow, 75% speed
-* UK Mogul ---- 17 bogies in tow, 75% speed
+* Narwhal --------------------- 19 bogies in tow, 50% speed
+* Great White ----------------- 16 bogies in tow, 100% speed
+* Iceberg --------------------- 18 bogies in tow, 75% speed
+* Salmon ---------------------- 10 bogies in tow, 100% speed
+* Small Fry ------------------- 6 bogies in tow, 25% speed
+* Barracuda ------------------- 15 bogies in tow, 100% speed
+* Squid ----------------------- 10 bogies in tow, 75% speed
+* UK Mogul -------------------- 17 bogies in tow, 75% speed
+* UK Tenwheeler Advanced ------ 16 bogies in tow, 100% speed
+* UK American Advanced -------- 10 bogies in tow, 75% speed
+* UK 0-4-4 Advanced ----------- 10 bogies in tow, 75% speed
+* UK Sixcoupled Tank Advanced - 19 bogies in tow, 50% speed
