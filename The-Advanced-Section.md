@@ -42,7 +42,7 @@ I'm starting to run out of names, if you can't tell. This is essentially an Exte
 ![2023-03-22_19 06 23](https://user-images.githubusercontent.com/41384786/227060043-31a5a302-c3cd-407a-825f-51ca0bfd5cd8.png)
 ![2023-03-22_19 08 32](https://user-images.githubusercontent.com/41384786/227060050-28caf186-713f-4cb0-9640-5fccd8e06f17.png)
 
-## UK Mogul
+## UK Mogul 2-6-0
 Used as a prototype for another engine I won't be publishing here.
 
 ![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
@@ -57,4 +57,5 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * Salmon ------ 10 bogies in tow, 100% speed
 * Small Fry ---- 6 bogies in tow, 25% speed
 * Barracuda --- 15 bogies in tow, 100% speed
+* Squid ------- 10 bogies in tow, 75% speed
 * UK Mogul ---- 17 bogies in tow, 75% speed
