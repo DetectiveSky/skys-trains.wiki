@@ -88,3 +88,4 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * UK American Advanced -------- 10 bogies in tow, 75% speed
 * UK 0-4-4 Advanced ----------- 10 bogies in tow, 75% speed
 * UK Sixcoupled Tank Advanced - 19 bogies in tow, 50% speed
+* UK Sixcoupled Advanced ------ 18 bogies in tow, 50% speed
