@@ -67,6 +67,11 @@ Unlike the vanilla version, it only comes in blue.
 
 ![2023-03-23_20 12 45](https://user-images.githubusercontent.com/41384786/227393051-070affcf-df29-45a4-a707-284e5b92fd3f.png)
 
+## UK Sixcoupled Advanced 0-6-0
+Unlike the vanilla version, it only comes in blue.
+
+![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
