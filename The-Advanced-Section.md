@@ -50,22 +50,22 @@ Used as a prototype for another engine I won't be publishing here.
 ## UK Tenwheeler Advanced 4-6-0
 Unlike the vanilla version, it only comes in blue.
 
-Pic TBA
+![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
 
 ## UK American Advanced 4-4-0
 Unlike the vanilla version, it only comes in blue.
 
-Pic TBA
+![2023-03-23_20 12 30](https://user-images.githubusercontent.com/41384786/227393013-4e8495cb-2604-4c75-bf95-ebd9b692d266.png)
 
 ## UK 0-4-4 Advanced 0-4-4T
 Unlike the vanilla version, it only comes in blue.
 
-Pic TBA
+![2023-03-23_20 12 38](https://user-images.githubusercontent.com/41384786/227393032-078ba1a8-bfe9-4bee-a9a5-c463096b0c4d.png)
 
 ## UK Sixcoupled Tank Advanced 0-6-0T
 Unlike the vanilla version, it only comes in blue.
 
-Pic TBA
+![2023-03-23_20 12 45](https://user-images.githubusercontent.com/41384786/227393051-070affcf-df29-45a4-a707-284e5b92fd3f.png)
 
 # Aesthetics vs. Performance Advanced
 
