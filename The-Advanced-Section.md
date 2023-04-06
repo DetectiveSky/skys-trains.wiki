@@ -43,7 +43,7 @@ I'm starting to run out of names, if you can't tell. This is essentially an Exte
 ![2023-03-22_19 08 32](https://user-images.githubusercontent.com/41384786/227060050-28caf186-713f-4cb0-9640-5fccd8e06f17.png)
 
 ## UK Mogul 2-6-0
-Used as a prototype for another engine I won't be publishing here.
+Used as a prototype for another engine I won't be publishing here. It only comes in green.
 
 ![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
 
@@ -72,6 +72,10 @@ Unlike the vanilla version, it only comes in blue.
 
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
 
+## UK Pacific 4-6-2
+The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
+![2023-04-05_18 09 07](https://user-images.githubusercontent.com/41384786/230240226-2d2b306a-26df-4c77-8b6b-9325945ee1b5.png)
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
@@ -89,3 +93,4 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * UK 0-4-4 Advanced ----------- 10 bogies in tow, 75% speed
 * UK Sixcoupled Tank Advanced - 19 bogies in tow, 50% speed
 * UK Sixcoupled Advanced ------ 18 bogies in tow, 50% speed
+* UK Pacific ------------------ 15 bogies in tow, 100% speed
