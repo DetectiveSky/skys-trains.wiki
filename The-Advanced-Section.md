@@ -1,4 +1,5 @@
 The "Advanced" section of the repo is meant as a warning that addons to Create are required - Extended Bogies, [Steam & Rails](https://www.curseforge.com/minecraft/mc-mods/create-steam-n-rails), and [Things & Misc](https://www.curseforge.com/minecraft/mc-mods/create-misc-and-things). Given the experimental nature of Extended Bogies, bugs may be present, so proceed with caution.
+**At this time, schematics involving unlinked bogies cannot be loaded.**
 
 That being said - allow me to go over the different engines you can use!
 
@@ -76,6 +77,9 @@ Unlike the vanilla version, it only comes in blue.
 The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
 ![2023-04-05_18 09 07](https://user-images.githubusercontent.com/41384786/230240226-2d2b306a-26df-4c77-8b6b-9325945ee1b5.png)
 
+## UK Single 4-2-2
+It's the first time I've used the default driving wheels in this entire mod. Unfortunately I couldn't get a picture, the world corrupted and it can't be loaded (because it uses an unlinked bogie).
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
@@ -94,3 +98,4 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * UK Sixcoupled Tank Advanced - 19 bogies in tow, 50% speed
 * UK Sixcoupled Advanced ------ 18 bogies in tow, 50% speed
 * UK Pacific ------------------ 15 bogies in tow, 100% speed
+* UK Single ------------------- 3 bogies in tow, 75% speed
