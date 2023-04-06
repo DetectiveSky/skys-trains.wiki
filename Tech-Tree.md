@@ -16,11 +16,11 @@ While it is not renewable, copper is plentiful in the world, and thus once a lar
 
 ## Cheap Coal
 
-Charcoal can also be used to reach this milestone, but it is largely a question of range: Once Coal starts being supplied to engines, they go faster, and new ones can be made to take advantage of fast refuelling at larger stations: Beluga and Killer Whale fit this purpose easily.
+Charcoal can also be used to reach this milestone, but it is largely a question of range: Once Coal starts being supplied to engines, they go faster, and new ones can be made to take advantage of fast refuelling at larger stations: Beluga, Killer Whale, Manatee and Dugong fit this purpose easily.
 
 ## Cheap Iron
 
-Create makes iron renewable far, far more easily, and its primary use is to build vaults: once iron is cheap enough, building the vault-tram prefab, vault-filled plank cars and boxcars, and vaultflats becomes trivial. The Landshark Tunnel Bore is also made far cheaper by a good source of iron, as are the more iron-heavy 2-plank car and bogie hopper.
+Create makes iron renewable far, far more easily, and its primary use is to build vaults: once iron is cheap enough, building the vault-tram prefab, vault-filled plank cars and boxcars, and vaultflats becomes trivial. The Landshark Tunnel Bore is also made far cheaper by a good source of iron, as are the more iron-heavy tunnel bore car, 2-plank car and bogie hopper.
 
 ## Cheap Glass
 
@@ -33,3 +33,7 @@ Again, this milestone seems rather trivial, but creating the passenger carriages
 ## Incredibly Cheap Wood, Copper, and Coal, as well as extensive long-distance routes
 
 This repo's crowning jewel, Big Blue, is a monster of an engine, and is incredibly expensive due to its large boiler. Due to its large number of bogies and enormous tender, it shines best on smaller-capacity express services that require little stopping and cross long distances between fuelling stops.
+
+## Cheap Deepslate and Create Stone
+
+With Create's decorative multicoloured stone and deepslate to spare, the UK engines can be built.
