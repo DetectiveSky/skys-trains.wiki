@@ -3,7 +3,10 @@ Because the list grew so big, I decided to cordon off the rolling stock (non-loc
 # Tankers
 So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank.
 
-![2022-11-15_21 19 50](https://user-images.githubusercontent.com/41384786/202069983-199de528-c0e4-472a-b532-0c35b5f8d130.png)
+### Gallery
+![2023-04-12_14 19 31](https://user-images.githubusercontent.com/41384786/231597559-6a3bffd4-1ab0-45ad-bff7-223e8bcddfa7.png)
+![2023-04-12_14 19 39](https://user-images.githubusercontent.com/41384786/231597562-49db4aeb-c2a8-4f20-87e2-509b772b20e4.png)
+![2023-04-12_14 19 46](https://user-images.githubusercontent.com/41384786/231597564-a8c8b7a3-d082-4dd7-bc4f-a4d5a58f546f.png)
 
 # Vaultflats
 As of April 2023, the Vaultflats have been lumped in with the [Stakeflats](https://github.com/DetectiveSky/skys-trains/wiki/Rolling-Stock-List#stakeflats).
@@ -61,7 +64,9 @@ Again, these are more aesthetically oriented, but with this many barrels they're
 As of April 2023 there are also variants loaded with logs instead, for extra aesthetics.
 
 ### Gallery
-![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
+![2023-04-12_14 19 53](https://user-images.githubusercontent.com/41384786/231597673-d888cf12-55b5-4774-890b-e763a28f4229.png)
+![2023-04-12_14 20 00](https://user-images.githubusercontent.com/41384786/231597679-ebfcda31-2a21-4f8a-919c-fcd5534f46b5.png)
+![2023-04-12_14 20 17](https://user-images.githubusercontent.com/41384786/231597681-85c5738d-ed31-4d7e-82e1-18470bd2b109.png)
 
 ![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
 
