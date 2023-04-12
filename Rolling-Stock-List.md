@@ -71,6 +71,9 @@ As of April 2023 there are also variants loaded with logs instead, for extra aes
 ![2023-04-12_11 34 34](https://user-images.githubusercontent.com/41384786/231511262-a96b01de-9070-4d6f-9829-5317ddc11e85.png)
 ![2023-04-12_11 35 58](https://user-images.githubusercontent.com/41384786/231511268-4d4f2bb6-9b7e-45c3-9ad0-6ed080f9060d.png)
 
+![2023-04-12_17 26 30](https://user-images.githubusercontent.com/41384786/231594522-d07e1938-a965-4448-ab0f-1b7464cdc2b6.png)
+![2023-04-12_17 43 25](https://user-images.githubusercontent.com/41384786/231594527-43434150-1233-42c9-9918-a8bf252fadc1.png)
+
 # GWR Carriages
 The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
 
