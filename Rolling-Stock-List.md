@@ -8,16 +8,10 @@ So named because I got tired of calling them "tank cars" in the filename. Carrie
 ![2022-11-15_18 46 19](https://user-images.githubusercontent.com/41384786/202053767-69c5bfec-7d14-414d-9207-f5c5c1c712b5.png)
 
 # Vaultflats
-Carries Items. Comes in three sizes: 5 blocks, 9 blocks, and 11 blocks. Unfortunately, the Vault reaches maximum size when the car is 11 blocks long. If enough interest is garnered (and/or I feel like it) I may make and add a 13-block-long vault car to the mix, to standardize it with the tank cars, or perhaps vice versa - I shrink the 13-block-long tank car down to 11 blocks. Probably the former, the latter feels too cursed.
-
-As of November 2022, there is now a second vault car design with the storage interface embedded into the flatcar, to allow for unloading setups lower to the ground and to match a bit more with the plank cars and hopper car.
-
-### Gallery
-![2022-11-15_20 55 48](https://user-images.githubusercontent.com/41384786/202066948-df2888eb-59b7-40fd-96ca-295d1e01cc45.png)
-![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
+As of April 2023, the Vaultflats have been lumped in with the [Stakeflats](https://github.com/DetectiveSky/skys-trains/wiki/Rolling-Stock-List#stakeflats).
 
 # Flatcars
-Allows for user customization of transport method. Comes in sizes ranging from 3 blocks long to 13 blocks long. On the 5-block and larger cars, some extra glue and endplanks are provided.
+Allows for user customization of transport method. Comes in sizes ranging from 3 blocks long to 13 blocks long. On the 7-block and larger cars, some extra glue and endplanks are provided.
 
 ### Gallery
 ![2022-11-15_21 33 07](https://user-images.githubusercontent.com/41384786/202070096-a0f28d50-aa1b-4e7f-a288-8098e1b06a82.png)
@@ -69,6 +63,9 @@ Again, these are more aesthetically oriented, but with this many barrels they're
 As of April 2023 there are also variants loaded with logs instead, for extra aesthetics.
 
 ### Gallery
+![2022-11-15_20 55 48](https://user-images.githubusercontent.com/41384786/202066948-df2888eb-59b7-40fd-96ca-295d1e01cc45.png)
+![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
+
 ![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
 
 ![2023-04-10_22 26 18](https://user-images.githubusercontent.com/41384786/231040511-2366446c-9573-4278-90ac-5aae4f97b70e.png)
