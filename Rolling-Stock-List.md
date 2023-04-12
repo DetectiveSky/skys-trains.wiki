@@ -53,6 +53,7 @@ The 2-plank car has similar presets.
 
 ![2023-04-12_16 27 46](https://user-images.githubusercontent.com/41384786/231580119-299e7086-3faa-4b05-b395-0c3fededf0d3.png)
 ![2023-04-12_16 38 12](https://user-images.githubusercontent.com/41384786/231580122-33862951-8030-4de6-83b6-ffbbbd64be4f.png)
+![2023-04-12_19 42 51](https://user-images.githubusercontent.com/41384786/231609764-0eb116de-c4a7-49b5-b344-cba37db35808.png)
 
 # Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
