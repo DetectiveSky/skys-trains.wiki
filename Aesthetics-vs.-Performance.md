@@ -38,6 +38,7 @@ For those looking to optimize their railways, I will post below a small list of 
 
 * 1-plank with hoppers ---------------------------------------- 75 stacks - 10.71 stacks/block
 * 2-plank ----------------------------------------------------- 85 stacks - 12.14 stacks/block
+* Small stakeflat with logs ---------------------------------- 162 stacks - 18.00 stacks/block
 * Flatbed tram with 8 barrels -------------------------------- 216 stacks - 30.86 stacks/block
 * Small stakeflat with barrels ------------------------------- 243 stacks - 48.60 stacks/block
 * Medium stakeflat with logs --------------------------------- 270 stacks - 24.55 stacks/block
