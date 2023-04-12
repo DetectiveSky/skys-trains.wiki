@@ -8,8 +8,6 @@ All vehicles in this repo are made with a width of 3 blocks + 2 trapdoors in min
 
 Platforms would ideally be set 1 or 2 blocks aboveground: each vehicle in this repo has its "deck" level with the tops of its bogies.
 
-Apologies for any suboptimal superglue use when loading from Creative; I made the first few of these when I wasn't sure how 0.5 superglue worked, and even after I'd learned there was a lot of rolling stock duplicating going on; enough to say "eh, not sure it's worth the effort".
-
 Fair warning, these NBTs all use a lot of spruce-wood components, and all the seats are red. Any changes to this I leave as an exercise to the user.
 
 The idea is that one makes a schematic of the train stuff they want to use, feeds it (plus materials) to a Schematicannon, and then comes back later to find a completed train component. This has been verified to work - the Schematicannon is capable of printing train bogies onto valid track given train casings.
