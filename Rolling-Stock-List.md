@@ -64,13 +64,16 @@ Much like the Boxcars, styled after a modern hopper car. It only has low-mounted
 
 # Stakeflats
 Again, these are more aesthetically oriented, but with this many barrels they're able to contend with the vaultflats.
-As of April 2023 there is also a variant loaded with logs instead, for extra aesthetics.
+As of April 2023 there are also variants loaded with logs instead, for extra aesthetics.
 
 ### Gallery
 ![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
 
 ![2023-04-10_22 26 18](https://user-images.githubusercontent.com/41384786/231040511-2366446c-9573-4278-90ac-5aae4f97b70e.png)
 ![2023-04-10_22 30 23](https://user-images.githubusercontent.com/41384786/231040517-43d1820c-620d-411a-a7f8-c53ba9ed32fa.png)
+
+![2023-04-12_11 34 34](https://user-images.githubusercontent.com/41384786/231511262-a96b01de-9070-4d6f-9829-5317ddc11e85.png)
+![2023-04-12_11 35 58](https://user-images.githubusercontent.com/41384786/231511268-4d4f2bb6-9b7e-45c3-9ad0-6ed080f9060d.png)
 
 # GWR Carriages
 The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
