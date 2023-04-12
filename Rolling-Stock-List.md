@@ -61,7 +61,6 @@ Again, these are more aesthetically oriented, but with this many barrels they're
 As of April 2023 there are also variants loaded with logs instead, for extra aesthetics.
 
 ### Gallery
-![2022-11-15_20 55 48](https://user-images.githubusercontent.com/41384786/202066948-df2888eb-59b7-40fd-96ca-295d1e01cc45.png)
 ![2022-11-15_18 51 01](https://user-images.githubusercontent.com/41384786/202053736-18d37353-2350-44a3-beb5-67254c1fb6e2.png)
 
 ![2022-11-15_18 37 59](https://user-images.githubusercontent.com/41384786/202053676-2dd99335-dceb-4e86-9021-55fc1f2e4ddf.png)
