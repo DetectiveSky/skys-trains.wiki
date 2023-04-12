@@ -1,11 +1,9 @@
 Because the list grew so big, I decided to cordon off the rolling stock (non-locomotive) list of contents into their own page.
 
 # Tankers
-So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank. As of November 2022 a second version with a low mounted interface (similar to the vault car alternates) have been added.
+So named because I got tired of calling them "tank cars" in the filename. Carries fluids, obviously. Comes in three sizes: 5 blocks, 9 blocks, and 13 blocks. Each step up adds an additional 3x3x3 Fluid Tank.
 
-### Gallery
 ![2022-11-15_21 19 50](https://user-images.githubusercontent.com/41384786/202069983-199de528-c0e4-472a-b532-0c35b5f8d130.png)
-![2022-11-15_18 46 19](https://user-images.githubusercontent.com/41384786/202053767-69c5bfec-7d14-414d-9207-f5c5c1c712b5.png)
 
 # Vaultflats
 As of April 2023, the Vaultflats have been lumped in with the [Stakeflats](https://github.com/DetectiveSky/skys-trains/wiki/Rolling-Stock-List#stakeflats).
