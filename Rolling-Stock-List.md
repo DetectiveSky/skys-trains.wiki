@@ -67,7 +67,6 @@ As of April 2023 there are also variants loaded with logs instead, for extra aes
 
 ![2023-04-10_22 26 18](https://user-images.githubusercontent.com/41384786/231040511-2366446c-9573-4278-90ac-5aae4f97b70e.png)
 ![2023-04-10_22 30 23](https://user-images.githubusercontent.com/41384786/231040517-43d1820c-620d-411a-a7f8-c53ba9ed32fa.png)
-
 ![2023-04-12_11 34 34](https://user-images.githubusercontent.com/41384786/231511262-a96b01de-9070-4d6f-9829-5317ddc11e85.png)
 ![2023-04-12_11 35 58](https://user-images.githubusercontent.com/41384786/231511268-4d4f2bb6-9b7e-45c3-9ad0-6ed080f9060d.png)
 ![2023-04-12_17 26 30](https://user-images.githubusercontent.com/41384786/231594522-d07e1938-a965-4448-ab0f-1b7464cdc2b6.png)
