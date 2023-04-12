@@ -51,7 +51,6 @@ The 1-plank car has additional presets filled with barrels & chests, Item Vaults
 The 2-plank car has similar presets.
 
 ### Gallery
-![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
 ![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
 ![2022-11-09_22 17 29](https://user-images.githubusercontent.com/41384786/200993761-9bc7a707-6da4-4dcc-bb31-e394e4309ff3.png)
 
