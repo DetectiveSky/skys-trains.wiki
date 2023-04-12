@@ -47,8 +47,8 @@ Functions similar to the vault car, but allows for a more aesthetic train, at th
 # Plank Cars
 Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
 
-The 1-plank car has additional presets filled with barrels, chests, Item Vaults, and hoppers. 
-The 2-plank car contains hoppers on the bottom, and can be built with the top full of chests, with the hoppers mostly removed and replaced with a 5x3x3 Item Vault, or with only the lower row of hoppers. It should be noted that the vault prefab is the only car to mix vaulted and unvaulted inventory space.
+The 1-plank car has additional presets filled with barrels & chests, Item Vaults, and various cargo blocks for aesthetic. 
+The 2-plank car has similar presets.
 
 ### Gallery
 ![2022-11-09_16 58 42](https://user-images.githubusercontent.com/41384786/200955551-d14e64b6-fcac-4a6a-8d52-ab3dc61ecd8c.png)
@@ -56,6 +56,9 @@ The 2-plank car contains hoppers on the bottom, and can be built with the top fu
 ![2022-11-09_22 17 29](https://user-images.githubusercontent.com/41384786/200993761-9bc7a707-6da4-4dcc-bb31-e394e4309ff3.png)
 
 ![2022-11-09_22 11 24](https://user-images.githubusercontent.com/41384786/200993774-bab867d0-957b-42f1-b553-85d269e551ad.png)
+
+![2023-04-12_16 27 46](https://user-images.githubusercontent.com/41384786/231580119-299e7086-3faa-4b05-b395-0c3fededf0d3.png)
+![2023-04-12_16 38 12](https://user-images.githubusercontent.com/41384786/231580122-33862951-8030-4de6-83b6-ffbbbd64be4f.png)
 
 # Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
