@@ -38,12 +38,15 @@ For those looking to optimize their railways, I will post below a small list of 
 
 * 1-plank with aesthetic cargo ---------------------------------- 54 stacks - 7.714 stacks/block
 * Empty 2-plank ------------------------------------------------ 129 stacks - 18.43 stacks/block
+* Brake carriage ----------------------------------------------- 160 stacks - 14.55 stacks/block
 * Small stakeflat with aesthetic cargo ------------------------- 162 stacks - 18.00 stacks/block
 * Flatbed tram with 8 barrels ---------------------------------- 216 stacks - 30.86 stacks/block
+* Works carriage ----------------------------------------------- 240 stacks - 21.82 stacks/block
 * Small stakeflat with barrels --------------------------------- 243 stacks - 48.60 stacks/block
 * Medium stakeflat with aesthetic cargo ------------------------ 270 stacks - 24.55 stacks/block
 * Bogie hopper ------------------------------------------------- 294 stacks - 26.73 stacks/block
 * 1-plank with vaults ------------------------------------------ 300 stacks - 42.86 stacks/block
+* Postal carriage ---------------------------------------------- 320 stacks - 29.01 stacks/block
 * Boxcar with vaults ------------------------------------------- 320 stacks - 45.71 stacks/block
 * Large stakeflat with aesthetic cargo ------------------------- 378 stacks - 29.08 stacks/block
 * Medium stakeflat with barrels -------------------------------- 405 stacks - 36.81 stacks/block
