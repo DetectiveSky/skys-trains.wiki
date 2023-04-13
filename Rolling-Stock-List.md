@@ -21,12 +21,18 @@ Allows for user customization of transport method. Comes in sizes ranging from 3
 # Carriages
 Lets users ride the train. Comes in two sizes: 5 blocks long (seating 4) and 9 blocks long (seating 10). Both sizes come with lights and doors for travel between cars.
 
+As of April 2023, the postal carriage, brake carriage and works carriage have been added. All of them carry freight, and the brake carriage contains sleeping quarters for two crew members.
+
 ### Gallery
 ![2022-09-20_09 58 34](https://user-images.githubusercontent.com/41384786/191279746-74080125-1459-4841-8d3e-f0f514d04f7c.png)
 ![2022-09-20_09 59 35](https://user-images.githubusercontent.com/41384786/191280007-2dff74c3-4090-4ce6-ba2d-d503d3630598.png)
 ![2022-09-20_09 58 46](https://user-images.githubusercontent.com/41384786/191280191-60fae653-55a6-4bb5-a3fb-10a60e3ea51b.png)
 ![2022-09-20_09 59 01](https://user-images.githubusercontent.com/41384786/191280197-2df3eb92-56ef-4180-b7f3-e9158bc09454.png)
 ![2022-09-20_09 59 49](https://user-images.githubusercontent.com/41384786/191280199-3a32ec7c-5e1f-43f7-8ab4-a9afd0c885e4.png)
+
+![2023-04-12_23 02 14](https://user-images.githubusercontent.com/41384786/231637868-879f244b-784a-4cd3-8e49-f219952e8da0.png)
+![2023-04-12_23 02 04](https://user-images.githubusercontent.com/41384786/231637875-e736c013-fc15-4b3f-9067-55057ae98ecc.png)
+![2023-04-12_23 01 54](https://user-images.githubusercontent.com/41384786/231637878-20b5e59f-0a8b-4bf6-94dc-c3647eeef395.png)
 
 # Boxcars
 Functions similar to the vault car, but allows for a more aesthetic train, at the cost of storage space. Comes in two-axle and four-axle variants, measuring 7 and 11 blocks each, with two different variants, one with barrels, one with Item Vaults.
@@ -124,3 +130,7 @@ For clearing the tracks of mobs. It isn't a locomotive but is intended to be att
 A flatcar with a vault and tunnel bore. It requires some drills to be added along the bottom but can otherwise just be placed at the front of a works train and sent along.
 
 ![2023-02-19_15 24 48](https://user-images.githubusercontent.com/41384786/219973436-0e0ac31b-8784-4b3d-8cf5-86c5e11b4d4f.png)
+
+# Brake Van
+Contains sleeping quarters for one crew member.
+![2023-04-12_23 02 26](https://user-images.githubusercontent.com/41384786/231637971-09956315-9f2d-4339-bbdd-9a62798c261b.png)
