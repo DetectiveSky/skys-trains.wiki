@@ -31,9 +31,9 @@ The tank-engine variant of the Beluga. Even a small coal bunker is better than n
 ![2022-11-10_10 10 41](https://user-images.githubusercontent.com/41384786/201132434-93c75da8-3282-4257-944c-0b89eb840b0d.png)
 
 ### Landshark 0-2-4T
-Essentially an early Beluga with a bunch of drills mounted to the back (note the engine is depicted here facing right). It bores holes big enough to drive one of this repo's trains through. I recommend coupling a vault car to it, and it should be noted that making this engine drivable by mobs or a Blaze Burner requires moving the chest for holding items and supplies.
+Landshark started as an early Beluga with a bunch of drills bolted to it, but this revision makes it an engine in its own right. The boiler has been moved and the cladding has been stripped off, it is now much cheaper to build, and it has its interfaces built into the frame now. It can also now be traversed to a connected carriage in the back, and it is now drivable by a mob out-of-the-box. It still requires drills glued to the bottom of the drill mounting, though.
 
-![2022-07-21_00 12 24](https://user-images.githubusercontent.com/41384786/191163729-13b3a21f-b99a-4021-b177-faa909f0cc19.png)
+![2023-04-16_19 11 40](https://user-images.githubusercontent.com/41384786/232349144-eb45508a-5c6c-4a07-afc3-0b81e7ad9025.png)
 
 ### Killer Whale 4-4-0
 I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine. As of March 2023 I've added a cab.
