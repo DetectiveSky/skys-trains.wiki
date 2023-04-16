@@ -66,6 +66,7 @@ The 2-plank car has similar presets.
 ![2023-04-12_16 27 46](https://user-images.githubusercontent.com/41384786/231580119-299e7086-3faa-4b05-b395-0c3fededf0d3.png)
 ![2023-04-12_16 38 12](https://user-images.githubusercontent.com/41384786/231580122-33862951-8030-4de6-83b6-ffbbbd64be4f.png)
 ![2023-04-12_19 42 51](https://user-images.githubusercontent.com/41384786/231609764-0eb116de-c4a7-49b5-b344-cba37db35808.png)
+![2023-04-16_14 34 19](https://user-images.githubusercontent.com/41384786/232335654-9ad80327-2c18-4e6e-901a-8d5eea76029a.png)
 
 # Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
@@ -90,6 +91,10 @@ As of April 2023 there are also variants loaded with logs instead, for extra aes
 ![2023-04-12_17 26 30](https://user-images.githubusercontent.com/41384786/231594522-d07e1938-a965-4448-ab0f-1b7464cdc2b6.png)
 
 ![2023-04-12_17 43 25](https://user-images.githubusercontent.com/41384786/231594527-43434150-1233-42c9-9918-a8bf252fadc1.png)
+
+![2023-04-16_14 48 31](https://user-images.githubusercontent.com/41384786/232335639-d4a55ad7-8d47-41ee-b4c4-8fe57362177b.png)
+
+![2023-04-16_14 54 29](https://user-images.githubusercontent.com/41384786/232335641-e8b9a487-fea2-4d2b-831b-f8e1a53f2c44.png)
 
 # GWR Carriages
 The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
