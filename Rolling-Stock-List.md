@@ -17,6 +17,7 @@ Allows for user customization of transport method. Comes in sizes ranging from 3
 ### Gallery
 ![2022-11-15_21 33 07](https://user-images.githubusercontent.com/41384786/202070096-a0f28d50-aa1b-4e7f-a288-8098e1b06a82.png)
 ![2022-09-20_10 03 57](https://user-images.githubusercontent.com/41384786/191281183-20994da7-eb4f-496b-b2af-fc5e2b23bfac.png)
+![2023-04-16_18 37 52](https://user-images.githubusercontent.com/41384786/232349294-3d20182d-5bb4-4817-877b-81f7a51a54b9.png)
 
 # Carriages
 Lets users ride the train. Comes in two sizes: 5 blocks long (seating 4) and 9 blocks long (seating 10). Both sizes come with lights and doors for travel between cars.
@@ -67,6 +68,7 @@ The 2-plank car has similar presets.
 ![2023-04-12_16 38 12](https://user-images.githubusercontent.com/41384786/231580122-33862951-8030-4de6-83b6-ffbbbd64be4f.png)
 ![2023-04-12_19 42 51](https://user-images.githubusercontent.com/41384786/231609764-0eb116de-c4a7-49b5-b344-cba37db35808.png)
 ![2023-04-16_14 34 19](https://user-images.githubusercontent.com/41384786/232335654-9ad80327-2c18-4e6e-901a-8d5eea76029a.png)
+![2023-04-16_18 37 45](https://user-images.githubusercontent.com/41384786/232349305-e5b61d21-f9a1-4689-9bb4-d7907db262a3.png)
 
 # Hopper
 Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
