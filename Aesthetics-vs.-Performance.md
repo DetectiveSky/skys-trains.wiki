@@ -37,12 +37,12 @@ When choosing the freight cars to assign to a train, it is most important to con
 For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave sufficient space between cars! The freight density figures will not have this accounted for. The list below is sorted by total capacity.
 
 * 1-plank with aesthetic cargo ---------------------------------- 54 stacks - 7.714 stacks/block
-* Small stakeflat with iron/copper ------------------------------ 81 stacks - 9.000 stacks/block
+* Small stakeflat with iron/copper/zinc/brass ------------------- 81 stacks - 9.000 stacks/block
 * Empty 2-plank ------------------------------------------------ 129 stacks - 18.43 stacks/block
-* Medium stakeflat with iron/copper ---------------------------- 135 stacks - 12.27 stacks/block
+* Medium stakeflat with iron/copper/zinc/brass ----------------- 135 stacks - 12.27 stacks/block
 * Brake carriage ----------------------------------------------- 160 stacks - 14.55 stacks/block
 * Small stakeflat with logs/planks ----------------------------- 162 stacks - 18.00 stacks/block
-* Large stakeflat with iron/copper ----------------------------- 189 stacks - 14.54 stacks/block
+* Large stakeflat with iron/copper/zinc/brass ------------------ 189 stacks - 14.54 stacks/block
 * Flatbed tram with 8 barrels ---------------------------------- 216 stacks - 30.86 stacks/block
 * Works carriage ----------------------------------------------- 240 stacks - 21.82 stacks/block
 * Small stakeflat with barrels --------------------------------- 243 stacks - 48.60 stacks/block
