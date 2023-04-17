@@ -20,6 +20,7 @@ In summary, the engines' weight and speed limits are as follows:
 * Killer Whale -------- 10 bogies in tow, 75% speed
 * UK American --------- 10 bogies in tow, 75% speed
 * UK 0-4-4T ----------- 10 bogies in tow, 75% speed
+* Dugong -------------- 14 bogies in tow, 50% speed
 * UK Six Coupled ------ 14 bogies in tow, 50% speed
 * UK Six Coupled Tank - 14 bogies in tow, 50% speed
 * Great Blue ---------- 14 bogies in tow, 100% speed
