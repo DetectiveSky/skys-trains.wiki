@@ -73,7 +73,7 @@ The 2-plank car has similar presets.
 Much like the plank cars, styled after a modern hopper car.
 
 ### Gallery
-![2022-11-09_11 11 06](https://user-images.githubusercontent.com/41384786/200890769-869d740e-a87c-4b86-ae44-70314be207ba.png)
+![2023-04-17_16 35 33](https://user-images.githubusercontent.com/41384786/232605485-43546717-9061-4478-a187-03eef3ad1a94.png)
 ![2023-04-16_22 51 34](https://user-images.githubusercontent.com/41384786/232366925-0fcc657e-201f-4186-b053-b04448878870.png)
 
 # Stakeflats
