@@ -47,7 +47,7 @@ For those looking to optimize their railways, I will post below a small list of 
 * Works carriage ----------------------------------------------- 240 stacks - 21.82 stacks/block
 * Small stakeflat with barrels --------------------------------- 243 stacks - 48.60 stacks/block
 * Medium stakeflat with logs/planks ---------------------------- 270 stacks - 24.55 stacks/block
-* Bogie hopper ------------------------------------------------- 294 stacks - 26.73 stacks/block
+* Bogie hopper ------------------------------------------------- 429 stacks - 39.00 stacks/block
 * 1-plank with vaults ------------------------------------------ 300 stacks - 42.86 stacks/block
 * Postal carriage ---------------------------------------------- 320 stacks - 29.01 stacks/block
 * Boxcar with vaults ------------------------------------------- 320 stacks - 45.71 stacks/block
@@ -63,6 +63,7 @@ For those looking to optimize their railways, I will post below a small list of 
 * GWR Parcel Van, Bogie ---------------------------------------- 720 stacks - 48.00 stacks/block
 * GWR Parcel Van, Antique -------------------------------------- 720 stacks - 65.45 stacks/block
 * Bogie boxcar with barrels ------------------------------------ 864 stacks - 78.55 stacks/block
+* Bogie hopper with aesthetic cargo ---------------------------- 891 stacks - 81.00 stacks/block
 * 2-plank with vault ------------------------------------------- 954 stacks - 136.3 stacks/block
 * Medium stakeflat with vault --------------------------------- 1260 stacks - 140.0 stacks/block
 * Large stakeflat with vault ---------------------------------- 1620 stacks - 147.3 stacks/block
