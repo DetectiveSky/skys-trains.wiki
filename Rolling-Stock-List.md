@@ -17,7 +17,6 @@ Allows for user customization of transport method. Comes in sizes ranging from 3
 ### Gallery
 ![2022-11-15_21 33 07](https://user-images.githubusercontent.com/41384786/202070096-a0f28d50-aa1b-4e7f-a288-8098e1b06a82.png)
 ![2022-09-20_10 03 57](https://user-images.githubusercontent.com/41384786/191281183-20994da7-eb4f-496b-b2af-fc5e2b23bfac.png)
-![2023-04-16_18 37 52](https://user-images.githubusercontent.com/41384786/232349294-3d20182d-5bb4-4817-877b-81f7a51a54b9.png)
 
 # Carriages
 Lets users ride the train. Comes in two sizes: 5 blocks long (seating 4) and 9 blocks long (seating 10). Both sizes come with lights and doors for travel between cars.
@@ -93,12 +92,10 @@ As of April 2023 there are also variants loaded with logs instead, for extra aes
 ![2023-04-12_11 34 34](https://user-images.githubusercontent.com/41384786/231511262-a96b01de-9070-4d6f-9829-5317ddc11e85.png)
 ![2023-04-12_11 35 58](https://user-images.githubusercontent.com/41384786/231511268-4d4f2bb6-9b7e-45c3-9ad0-6ed080f9060d.png)
 ![2023-04-12_17 26 30](https://user-images.githubusercontent.com/41384786/231594522-d07e1938-a965-4448-ab0f-1b7464cdc2b6.png)
-
 ![2023-04-12_17 43 25](https://user-images.githubusercontent.com/41384786/231594527-43434150-1233-42c9-9918-a8bf252fadc1.png)
-
 ![2023-04-16_14 48 31](https://user-images.githubusercontent.com/41384786/232335639-d4a55ad7-8d47-41ee-b4c4-8fe57362177b.png)
-
 ![2023-04-16_14 54 29](https://user-images.githubusercontent.com/41384786/232335641-e8b9a487-fea2-4d2b-831b-f8e1a53f2c44.png)
+![2023-04-16_18 37 52](https://user-images.githubusercontent.com/41384786/232349294-3d20182d-5bb4-4817-877b-81f7a51a54b9.png)
 
 # GWR Carriages
 The user that spurred me to make the UK Ten Wheeler and the UK American asked for carriages like the BR Mark 1s, so I started making similar stuff in GWR colours (it's the easiest to replicate in Minecraft at the scale I'm working at). Along the way I also discovered some more antique style stuff I could easily replicate. The corridor carriages come with decorative luggage racks and the option for a clearstory (in most cases).
