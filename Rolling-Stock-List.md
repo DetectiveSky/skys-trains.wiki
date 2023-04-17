@@ -70,10 +70,12 @@ The 2-plank car has similar presets.
 ![2023-04-16_14 34 19](https://user-images.githubusercontent.com/41384786/232335654-9ad80327-2c18-4e6e-901a-8d5eea76029a.png)
 ![2023-04-16_18 37 45](https://user-images.githubusercontent.com/41384786/232349305-e5b61d21-f9a1-4689-9bb4-d7907db262a3.png)
 
-# Hopper
-Much like the Boxcars, styled after a modern hopper car. It only has low-mounted interfaces.
+# Hoppers
+Much like the plank cars, styled after a modern hopper car.
 
+### Gallery
 ![2022-11-09_11 11 06](https://user-images.githubusercontent.com/41384786/200890769-869d740e-a87c-4b86-ae44-70314be207ba.png)
+![2023-04-16_22 51 34](https://user-images.githubusercontent.com/41384786/232366925-0fcc657e-201f-4186-b053-b04448878870.png)
 
 # Stakeflats
 Again, these are more aesthetically oriented, but with this many barrels they're able to contend with the vaultflats.
