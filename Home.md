@@ -14,49 +14,36 @@ The idea is that one makes a schematic of the train stuff they want to use, feed
 
 # Locomotives
 
-The locomotives in this repo fall into two broad categories: Engines and Trams.
+## Tier 0
 
-## Engines
-The Engines are streamlined, meant to evoke Gresley's A4s, and have functional whistles.
+### Trams
+The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
 
-### Beluga 4-2-0
-Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on fuel. As of March 2023 I've added a cab to protect against the elements.
+Each tram is more or less the same: 0-4-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
 
-![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
-![2023-03-08_13 49 36](https://user-images.githubusercontent.com/41384786/223807532-09770c32-f30e-4c8c-8a01-b240c9241529.png)
+![2022-09-20_10 00 21](https://user-images.githubusercontent.com/41384786/191280478-7ea89231-0cdf-4697-91b6-e3a1a00589d3.png)
+![2022-09-20_10 01 24](https://user-images.githubusercontent.com/41384786/191280507-2efe3c34-a50c-4647-bada-9e28c277c2b0.png)
+![2022-09-20_10 02 38](https://user-images.githubusercontent.com/41384786/191280521-ef223d4b-6835-437e-a169-eda76d3fd8d9.png)
+![2022-09-20_10 03 34](https://user-images.githubusercontent.com/41384786/191280585-56b6e38d-d550-41d8-aed8-fda9e2f0546c.png)
+![2022-09-20_10 03 41](https://user-images.githubusercontent.com/41384786/191280611-adb3b975-12fc-4563-af6a-5e972544a41f.png)
 
+## Tier 1
 ### Dolphin 4-2-0T
 The tank-engine variant of the Beluga. Even a small coal bunker is better than nothing at all.
 
 ![2022-11-10_10 10 41](https://user-images.githubusercontent.com/41384786/201132434-93c75da8-3282-4257-944c-0b89eb840b0d.png)
 
-### Landshark 0-2-4T
-Landshark started as an early Beluga with a bunch of drills bolted to it, but this revision makes it an engine in its own right. The boiler has been moved and the cladding has been stripped off, it is now much cheaper to build, and it has its interfaces built into the frame now. It can also now be traversed to a connected carriage in the back, and it is now drivable by a mob out-of-the-box. It still requires drills glued to the bottom of the drill mounting, though, and its bridge builder is currently set to just cobblestone.
-
-![2023-04-16_19 11 40](https://user-images.githubusercontent.com/41384786/232349144-eb45508a-5c6c-4a07-afc3-0b81e7ad9025.png)
-
-### Killer Whale 4-4-0
-I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine. As of March 2023 I've added a cab.
-
-![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
-![2023-03-08_13 49 24](https://user-images.githubusercontent.com/41384786/223807625-10c6bfc8-a655-4a76-b738-01dbae2aa016.png)
-
-### Great Blue 4-6-0
-This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab.
-
-![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
-![2023-03-08_13 49 14](https://user-images.githubusercontent.com/41384786/223807710-c290f394-f147-48e6-825e-a2cba3da4968.png)
-
-### Hammerhead Steam-Electric
-So named for its double ended design. Inspired by the SR Leader class. It can carry two barrels of fuel (or 54 stacks), the highest capcity-to-bogie ratio of the repo. 
-
-![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
-![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
-
 ### Porpoise 0-4-0T
 I wanted to make a little shunter to go with Dolphin - it's essentially Dolphin but smaller.
 
 ![2022-11-10_09 57 46](https://user-images.githubusercontent.com/41384786/201130398-02ebcb4a-4d23-46f5-9cf2-121ba53f0534.png)
+
+## Tier 2
+### Beluga 4-2-0
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on fuel. As of March 2023 I've added a cab to protect against the elements.
+
+![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
+![2023-03-08_13 49 36](https://user-images.githubusercontent.com/41384786/223807532-09770c32-f30e-4c8c-8a01-b240c9241529.png)
 
 ### Manatee 0-4-0
 I decided to make a tender version of Porpoise, like Beluga and Dolphin. There's also a version with a cab.
@@ -64,17 +51,23 @@ I decided to make a tender version of Porpoise, like Beluga and Dolphin. There's
 ![2023-03-08_13 48 23](https://user-images.githubusercontent.com/41384786/223807950-e3f3e217-19ca-4b87-a708-05ae94e8d269.png)
 ![2023-03-08_13 48 34](https://user-images.githubusercontent.com/41384786/223807954-28d558d0-8d7d-4764-bf19-258c5981ee71.png)
 
+### Landshark 0-2-4T
+Landshark started as an early Beluga with a bunch of drills bolted to it, but this revision makes it an engine in its own right. The boiler has been moved and the cladding has been stripped off, it is now much cheaper to build, and it has its interfaces built into the frame now. It can also now be traversed to a connected carriage in the back, and it is now drivable by a mob out-of-the-box. It still requires drills glued to the bottom of the drill mounting, though, and its bridge builder is currently set to just cobblestone.
+
+![2023-04-16_19 11 40](https://user-images.githubusercontent.com/41384786/232349144-eb45508a-5c6c-4a07-afc3-0b81e7ad9025.png)
+
+## Tier 3
+### Killer Whale 4-4-0
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer Beluga. As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine. As of March 2023 I've added a cab.
+
+![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
+![2023-03-08_13 49 24](https://user-images.githubusercontent.com/41384786/223807625-10c6bfc8-a655-4a76-b738-01dbae2aa016.png)
+
 ### Dugong 0-6-0
 Much like Manatee, but the counterpart of the Killer Whale. Also comes with a cab.
 
 ![2023-03-08_14 35 29](https://user-images.githubusercontent.com/41384786/223825598-2644f53c-5d55-4049-bef5-2f0ca06b3e11.png)
 ![2023-03-08_14 33 14](https://user-images.githubusercontent.com/41384786/223825622-8f033dba-0c73-4825-8ba5-c5c7469fda7c.png)
-
-### UK Ten Wheeler 4-6-0
-Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender. It comes in red, green, and blue, too. Note it loads coal from an unorthodox spot - above the rear of the tender - but it holds 3 barrels of the stuff.
-
-![2023-01-02_19 45 20](https://user-images.githubusercontent.com/41384786/210302138-e1726d16-aff2-4570-b84a-717b09bd47e4.png)
-![2023-01-02_19 45 34](https://user-images.githubusercontent.com/41384786/210302143-a949280f-2c66-4191-ab77-85e2cbce7a89.png)
 
 ### UK American 4-4-0 "Sting"
 So named for the singer of "Englishman in New York". It's the UK Ten Wheeler but smaller. The tender loads in a similar manner to the Ten Wheeler, but only holds one barrel of coal.
@@ -99,14 +92,21 @@ It's the 0-4-4 but with the rear bogie replaced with an extra set of drivers.
 ![2023-02-19_17 37 34](https://user-images.githubusercontent.com/41384786/219980481-c7c287a7-5e36-4e06-a581-9564267eae07.png)
 ![2023-02-19_17 44 23](https://user-images.githubusercontent.com/41384786/219980482-6b132fd3-908f-4e3c-a84c-244e31f3b244.png)
 
-## Trams
-The Trams are boxy, designed more for shorter journeys within a base or city than racing through the wilderness. Function over form, you might say.
+## Tier 4
+### Great Blue 4-6-0
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab.
 
-Each tram is more or less the same: 0-4-0, with some simple boards on the sides. Presets are available with a 3x3x3 Item Vault and a 3x3x3 Fluid Tank, but there's also a flatbed version in case you wanted to substitute your own cargo storage method. There's even a passenger variant with a bell, a light, and an enclosed cabin, which seats 8. It has a door in the rear for access to any coupled passenger cars.
+![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
+![2023-03-08_13 49 14](https://user-images.githubusercontent.com/41384786/223807710-c290f394-f147-48e6-825e-a2cba3da4968.png)
 
-### Gallery
-![2022-09-20_10 00 21](https://user-images.githubusercontent.com/41384786/191280478-7ea89231-0cdf-4697-91b6-e3a1a00589d3.png)
-![2022-09-20_10 01 24](https://user-images.githubusercontent.com/41384786/191280507-2efe3c34-a50c-4647-bada-9e28c277c2b0.png)
-![2022-09-20_10 02 38](https://user-images.githubusercontent.com/41384786/191280521-ef223d4b-6835-437e-a169-eda76d3fd8d9.png)
-![2022-09-20_10 03 34](https://user-images.githubusercontent.com/41384786/191280585-56b6e38d-d550-41d8-aed8-fda9e2f0546c.png)
-![2022-09-20_10 03 41](https://user-images.githubusercontent.com/41384786/191280611-adb3b975-12fc-4563-af6a-5e972544a41f.png)
+### Hammerhead Steam-Electric
+So named for its double ended design. Inspired by the SR Leader class. It can carry two barrels of fuel (or 54 stacks), the highest capcity-to-bogie ratio of the repo. 
+
+![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
+![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
+
+### UK Ten Wheeler 4-6-0
+Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender. It comes in red, green, and blue, too. Note it loads coal from an unorthodox spot - above the rear of the tender - but it holds 3 barrels of the stuff.
+
+![2023-01-02_19 45 20](https://user-images.githubusercontent.com/41384786/210302138-e1726d16-aff2-4570-b84a-717b09bd47e4.png)
+![2023-01-02_19 45 34](https://user-images.githubusercontent.com/41384786/210302143-a949280f-2c66-4191-ab77-85e2cbce7a89.png)
