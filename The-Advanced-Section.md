@@ -88,18 +88,23 @@ The middle bogie will need to be unlinked when loading this engine. It has a cor
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
 
-* Narwhal --------------------- 19 bogies in tow, 50% speed
-* Great White ----------------- 16 bogies in tow, 100% speed
-* Iceberg --------------------- 18 bogies in tow, 75% speed
-* Salmon ---------------------- 10 bogies in tow, 100% speed
+### Tier 1
 * Small Fry ------------------- 6 bogies in tow, 25% speed
-* Barracuda ------------------- 15 bogies in tow, 100% speed
+### Tier 2
+* UK Single ------------------- 3 bogies in tow, 75% speed
+### Tier 3
 * Squid ----------------------- 10 bogies in tow, 75% speed
-* UK Mogul -------------------- 17 bogies in tow, 75% speed
-* UK Tenwheeler Advanced ------ 16 bogies in tow, 100% speed
 * UK American Advanced -------- 10 bogies in tow, 75% speed
 * UK 0-4-4 Advanced ----------- 10 bogies in tow, 75% speed
-* UK Sixcoupled Tank Advanced - 19 bogies in tow, 50% speed
-* UK Sixcoupled Advanced ------ 18 bogies in tow, 50% speed
-* UK Pacific ------------------ 15 bogies in tow, 100% speed
-* UK Single ------------------- 3 bogies in tow, 75% speed
+* UK Sixcoupled Tank Advanced - 14 bogies in tow, 50% speed
+* UK Sixcoupled Advanced ------ 14 bogies in tow, 50% speed
+### Tier 4
+* Narwhal --------------------- 18 bogies in tow, 50% speed
+* Salmon ---------------------- 10 bogies in tow, 100% speed
+* UK Mogul -------------------- 14 bogies in tow, 75% speed
+### Tier 5
+* Great White ----------------- 14 bogies in tow, 100% speed
+* Iceberg --------------------- 18 bogies in tow, 75% speed
+* Barracuda ------------------- 14 bogies in tow, 100% speed
+* UK Tenwheeler Advanced ------ 14 bogies in tow, 100% speed
+* UK Pacific ------------------ 14 bogies in tow, 100% speed
