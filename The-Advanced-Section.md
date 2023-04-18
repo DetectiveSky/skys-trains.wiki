@@ -10,7 +10,7 @@ The Narwhal is an initial experiment with Extended Bogies, an 0-6-0T shunter. Na
 ![2023-03-06_22 21 22](https://user-images.githubusercontent.com/41384786/223327241-1831261a-54da-42d0-b9cb-fd8231e68801.png)
 
 ## Great White 4-6-0
-An experiment with using Extended Bogies to miniaturize the Great Blue. Also comes with a cab variant.
+An experiment with using Extended Bogies to miniaturize the [Great Blue](https://github.com/DetectiveSky/skys-trains/wiki#great-blue-4-6-0). Also comes with a cab variant.
 
 ![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
 ![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
@@ -38,7 +38,7 @@ I've always loved Pacifics, and it was only a matter of time before I made one. 
 ![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
 
 ## Squid 4-4-0
-I'm starting to run out of names, if you can't tell. This is essentially an Extended Bogies version of Killer Whale.
+I'm starting to run out of names, if you can't tell. This is essentially an Extended Bogies version of [Killer Whale](https://github.com/DetectiveSky/skys-trains/wiki#killer-whale-4-4-0).
 
 ![2023-03-22_19 06 23](https://user-images.githubusercontent.com/41384786/227060043-31a5a302-c3cd-407a-825f-51ca0bfd5cd8.png)
 ![2023-03-22_19 08 32](https://user-images.githubusercontent.com/41384786/227060050-28caf186-713f-4cb0-9640-5fccd8e06f17.png)
@@ -49,27 +49,27 @@ Used as a prototype for another engine I won't be publishing here. It only comes
 ![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
 
 ## UK Tenwheeler Advanced 4-6-0
-Unlike the vanilla version, it only comes in blue.
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-ten-wheeler-4-6-0), it only comes in blue.
 
 ![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
 
 ## UK American Advanced 4-4-0
-Unlike the vanilla version, it only comes in blue.
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-american-4-4-0-sting), it only comes in blue.
 
 ![2023-03-23_20 12 30](https://user-images.githubusercontent.com/41384786/227393013-4e8495cb-2604-4c75-bf95-ebd9b692d266.png)
 
 ## UK 0-4-4 Advanced 0-4-4T
-Unlike the vanilla version, it only comes in blue.
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-0-4-4t), it only comes in blue.
 
 ![2023-03-23_20 12 38](https://user-images.githubusercontent.com/41384786/227393032-078ba1a8-bfe9-4bee-a9a5-c463096b0c4d.png)
 
 ## UK Sixcoupled Tank Advanced 0-6-0T
-Unlike the vanilla version, it only comes in blue.
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-six-coupled-tank-0-6-0t), it only comes in blue.
 
 ![2023-03-23_20 12 45](https://user-images.githubusercontent.com/41384786/227393051-070affcf-df29-45a4-a707-284e5b92fd3f.png)
 
 ## UK Sixcoupled Advanced 0-6-0
-Unlike the vanilla version, it only comes in blue.
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-six-coupled-0-6-0), it only comes in blue.
 
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
 
