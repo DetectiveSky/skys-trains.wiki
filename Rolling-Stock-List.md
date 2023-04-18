@@ -8,9 +8,6 @@ So named because I got tired of calling them "tank cars" in the filename. Carrie
 ![2023-04-12_14 19 39](https://user-images.githubusercontent.com/41384786/231597562-49db4aeb-c2a8-4f20-87e2-509b772b20e4.png)
 ![2023-04-12_14 19 46](https://user-images.githubusercontent.com/41384786/231597564-a8c8b7a3-d082-4dd7-bc4f-a4d5a58f546f.png)
 
-# Vaultflats
-As of April 2023, the Vaultflats have been lumped in with the [Stakeflats](https://github.com/DetectiveSky/skys-trains/wiki/Rolling-Stock-List#stakeflats).
-
 # Flatcars
 Allows for user customization of transport method. Comes in sizes ranging from 3 blocks long to 13 blocks long. On the 7-block and larger cars, some extra glue and endplanks are provided.
 
@@ -51,13 +48,12 @@ Functions similar to the vault car, but allows for a more aesthetic train, at th
 ![2022-11-09_11 21 47](https://user-images.githubusercontent.com/41384786/200889200-4df5c1f2-bb68-47b9-a556-ca1571c94856.png)
 ![2022-11-09_11 22 02](https://user-images.githubusercontent.com/41384786/200889205-839e6ace-edc4-479b-a4aa-9c94ee4bccb4.png)
 
-# Plank Cars
+# Plank Cars & Hoppers
 Much like the Boxcars, allowing for more aesthetic trains at the cost of storage space. Due to size limitations, these do not come equipped with the standard interface, having only the lower one mounted to the car bed.
 
-The 1-plank car has additional presets filled with barrels & chests, Item Vaults, and various cargo blocks for aesthetic. 
-The 2-plank car has similar presets.
+The cars have additional presets filled with barrels & chests, Item Vaults, and various cargo blocks for aesthetic.
 
-### Gallery
+### Gallery: Plank Cars
 ![2022-11-09_16 58 53](https://user-images.githubusercontent.com/41384786/200955555-d0102d60-dfb7-4ccb-9760-17bc38bb8985.png)
 ![2022-11-09_22 17 29](https://user-images.githubusercontent.com/41384786/200993761-9bc7a707-6da4-4dcc-bb31-e394e4309ff3.png)
 
@@ -69,10 +65,7 @@ The 2-plank car has similar presets.
 ![2023-04-16_14 34 19](https://user-images.githubusercontent.com/41384786/232335654-9ad80327-2c18-4e6e-901a-8d5eea76029a.png)
 ![2023-04-16_18 37 45](https://user-images.githubusercontent.com/41384786/232349305-e5b61d21-f9a1-4689-9bb4-d7907db262a3.png)
 
-# Hoppers
-Much like the plank cars, styled after a modern hopper car.
-
-### Gallery
+### Gallery: Hoppers
 ![2023-04-17_16 35 33](https://user-images.githubusercontent.com/41384786/232605485-43546717-9061-4478-a187-03eef3ad1a94.png)
 ![2023-04-16_22 51 34](https://user-images.githubusercontent.com/41384786/232366925-0fcc657e-201f-4186-b053-b04448878870.png)
 
@@ -116,7 +109,7 @@ Antique 1st class, open table carriage and compartment carriage seat 8 (4 per co
 ![2023-01-05_17 37 01](https://user-images.githubusercontent.com/41384786/210893632-5d4f6aac-ed92-48e0-bd31-ec0321cc3ca2.png)
 ![2023-01-05_17 37 33](https://user-images.githubusercontent.com/41384786/210893633-11cc6fee-b8bf-49a8-ad9e-da51a2421140.png)
 
-# GWR Parcel Van
+## GWR Parcel Van
 While reading up on the GWR's old coaches, I decided to make a small parcel van for freight transport within passenger trains. Interfaces are above the doors, it's not equipped with corridors, and it uses vaults to prevent anything from happening to the cargo. 
 
 The second version is a refurbished open carriage, and will fit in better with the bogie carriages. The interfaces for this one are on the ends of the carriage beside the side doors.
@@ -126,7 +119,7 @@ The second version is a refurbished open carriage, and will fit in better with t
 ![2023-01-06_00 12 43](https://user-images.githubusercontent.com/41384786/210937982-ca2b3804-55f1-4779-8cda-7e6d9af37781.png)
 ![2023-01-06_00 12 56](https://user-images.githubusercontent.com/41384786/210937986-2b8aa322-c138-4b38-a366-1d3bf8ccb11c.png)
 
-# GWR Works Carriage
+## GWR Works Carriage
 I modified a GWR coach to hold a decent sized vault and a pair of seats, intended for use with the Landshark or the standalone tunnel bore.
 
 ### Gallery
