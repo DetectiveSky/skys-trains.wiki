@@ -93,17 +93,18 @@ It's the [0-4-4](https://github.com/DetectiveSky/skys-trains/wiki#uk-0-4-4t) but
 ![2023-02-19_17 44 23](https://user-images.githubusercontent.com/41384786/219980482-6b132fd3-908f-4e3c-a84c-244e31f3b244.png)
 
 ## Tier 4
-### Great Blue 4-6-0
-This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab.
-
-![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
-![2023-03-08_13 49 14](https://user-images.githubusercontent.com/41384786/223807710-c290f394-f147-48e6-825e-a2cba3da4968.png)
-
 ### Hammerhead Steam-Electric
 So named for its double ended design. Inspired by the SR Leader class. It can carry two barrels of fuel (or 54 stacks), the highest capcity-to-bogie ratio of the repo. 
 
 ![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
 ![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
+
+## Tier 5
+### Great Blue 4-6-0
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab.
+
+![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
+![2023-03-08_13 49 14](https://user-images.githubusercontent.com/41384786/223807710-c290f394-f147-48e6-825e-a2cba3da4968.png)
 
 ### UK Ten Wheeler 4-6-0
 Someone on the Shalz discord wanted a big UK style engine a la Keralis' Flying Hermit. This was the result. There is also a variant with a corridor tender. It comes in red, green, and blue, too. Note it loads coal from an unorthodox spot - above the rear of the tender - but it holds 3 barrels of the stuff.
