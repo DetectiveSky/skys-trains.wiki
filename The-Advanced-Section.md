@@ -4,81 +4,85 @@ The "Advanced" section of the repo is meant as a warning that addons to Create a
 That being said - allow me to go over the different engines you can use!
 
 # Engines
-## Narwhal 0-6-0T
-The Narwhal is an initial experiment with Extended Bogies, an 0-6-0T shunter. Named for the long, prominent funnel.
-
-![2023-03-06_22 21 22](https://user-images.githubusercontent.com/41384786/223327241-1831261a-54da-42d0-b9cb-fd8231e68801.png)
-
-## Great White 4-6-0
-An experiment with using Extended Bogies to miniaturize the [Great Blue](https://github.com/DetectiveSky/skys-trains/wiki#great-blue-4-6-0). Also comes with a cab variant.
-
-![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
-![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
-
-## Iceberg 0-6-2T
-Named for the blocky shape.
-
-![2023-03-06_22 54 50](https://user-images.githubusercontent.com/41384786/223327282-bad3988d-ced6-46e8-af95-de21d070933f.png)
-
-## Salmon 4-4-2
-My first engine that uses unlinked bogies. Also comes with a cab variant.
-
-![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
-![2023-03-11_15 57 08](https://user-images.githubusercontent.com/41384786/224511387-50d64c5d-eeae-485b-9c6c-176490818f9c.png)
-
-## Small Fry 0-4-0T
+## Tier 1
+### Small Fry 0-4-0T
 After finding the 0-4-0 bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
 
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
-## Barracuda 4-6-2
-I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
+## Tier 2
+### UK Single 4-2-2
+It's the first time I've used the default driving wheels in this entire mod. Unfortunately I couldn't get a picture, the world corrupted and it can't be loaded (because it uses an unlinked bogie).
 
-![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
-![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
+## Tier 3
+### Narwhal 0-6-0T
+The Narwhal is an initial experiment with Extended Bogies, an 0-6-0T shunter. Named for the long, prominent funnel.
 
-## Squid 4-4-0
+![2023-03-06_22 21 22](https://user-images.githubusercontent.com/41384786/223327241-1831261a-54da-42d0-b9cb-fd8231e68801.png)
+
+### Squid 4-4-0
 I'm starting to run out of names, if you can't tell. This is essentially an Extended Bogies version of [Killer Whale](https://github.com/DetectiveSky/skys-trains/wiki#killer-whale-4-4-0).
 
 ![2023-03-22_19 06 23](https://user-images.githubusercontent.com/41384786/227060043-31a5a302-c3cd-407a-825f-51ca0bfd5cd8.png)
 ![2023-03-22_19 08 32](https://user-images.githubusercontent.com/41384786/227060050-28caf186-713f-4cb0-9640-5fccd8e06f17.png)
 
-## UK Mogul 2-6-0
-Used as a prototype for another engine I won't be publishing here. It only comes in green.
-
-![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
-
-## UK Tenwheeler Advanced 4-6-0
-Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-ten-wheeler-4-6-0), it only comes in blue.
-
-![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
-
-## UK American Advanced 4-4-0
+### UK American Advanced 4-4-0
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-american-4-4-0-sting), it only comes in blue.
 
 ![2023-03-23_20 12 30](https://user-images.githubusercontent.com/41384786/227393013-4e8495cb-2604-4c75-bf95-ebd9b692d266.png)
 
-## UK 0-4-4 Advanced 0-4-4T
+### UK 0-4-4 Advanced 0-4-4T
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-0-4-4t), it only comes in blue.
 
 ![2023-03-23_20 12 38](https://user-images.githubusercontent.com/41384786/227393032-078ba1a8-bfe9-4bee-a9a5-c463096b0c4d.png)
 
-## UK Sixcoupled Tank Advanced 0-6-0T
+### UK Sixcoupled Tank Advanced 0-6-0T
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-six-coupled-tank-0-6-0t), it only comes in blue.
 
 ![2023-03-23_20 12 45](https://user-images.githubusercontent.com/41384786/227393051-070affcf-df29-45a4-a707-284e5b92fd3f.png)
 
-## UK Sixcoupled Advanced 0-6-0
+### UK Sixcoupled Advanced 0-6-0
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-six-coupled-0-6-0), it only comes in blue.
 
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
 
-## UK Pacific 4-6-2
+## Tier 4
+### Iceberg 0-6-2T
+Named for the blocky shape.
+
+![2023-03-06_22 54 50](https://user-images.githubusercontent.com/41384786/223327282-bad3988d-ced6-46e8-af95-de21d070933f.png)
+
+### Great White 4-6-0
+An experiment with using Extended Bogies to miniaturize the [Great Blue](https://github.com/DetectiveSky/skys-trains/wiki#great-blue-4-6-0). Also comes with a cab variant.
+
+![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
+![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
+
+### Salmon 4-4-2
+My first engine that uses unlinked bogies. Also comes with a cab variant.
+
+![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
+![2023-03-11_15 57 08](https://user-images.githubusercontent.com/41384786/224511387-50d64c5d-eeae-485b-9c6c-176490818f9c.png)
+
+### Barracuda 4-6-2
+I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
+
+![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
+![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
+
+### UK Tenwheeler Advanced 4-6-0
+Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-ten-wheeler-4-6-0), it only comes in blue.
+
+![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
+
+### UK Mogul 2-6-0
+Used as a prototype for another engine I won't be publishing here. It only comes in green.
+
+![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
+
+### UK Pacific 4-6-2
 The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
 ![2023-04-05_18 09 07](https://user-images.githubusercontent.com/41384786/230240226-2d2b306a-26df-4c77-8b6b-9325945ee1b5.png)
-
-## UK Single 4-2-2
-It's the first time I've used the default driving wheels in this entire mod. Unfortunately I couldn't get a picture, the world corrupted and it can't be loaded (because it uses an unlinked bogie).
 
 # Aesthetics vs. Performance Advanced
 
