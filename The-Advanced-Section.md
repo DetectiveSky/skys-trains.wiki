@@ -47,6 +47,18 @@ Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
 
 ## Tier 4
+### Salmon 4-4-2
+My first engine that uses unlinked bogies. Also comes with a cab variant.
+
+![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
+![2023-03-11_15 57 08](https://user-images.githubusercontent.com/41384786/224511387-50d64c5d-eeae-485b-9c6c-176490818f9c.png)
+
+### UK Mogul 2-6-0
+Used as a prototype for another engine I won't be publishing here. It only comes in green.
+
+![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
+
+## Tier 5
 ### Iceberg 0-6-2T
 Named for the blocky shape.
 
@@ -58,12 +70,6 @@ An experiment with using Extended Bogies to miniaturize the [Great Blue](https:/
 ![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
 ![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
 
-### Salmon 4-4-2
-My first engine that uses unlinked bogies. Also comes with a cab variant.
-
-![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
-![2023-03-11_15 57 08](https://user-images.githubusercontent.com/41384786/224511387-50d64c5d-eeae-485b-9c6c-176490818f9c.png)
-
 ### Barracuda 4-6-2
 I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
 
@@ -74,11 +80,6 @@ I've always loved Pacifics, and it was only a matter of time before I made one. 
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-ten-wheeler-4-6-0), it only comes in blue.
 
 ![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
-
-### UK Mogul 2-6-0
-Used as a prototype for another engine I won't be publishing here. It only comes in green.
-
-![2023-03-06_22 22 54](https://user-images.githubusercontent.com/41384786/223327695-d45dc04d-e656-40f5-9c0c-859d1f4734a2.png)
 
 ### UK Pacific 4-6-2
 The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
