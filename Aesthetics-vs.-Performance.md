@@ -41,28 +41,30 @@ When choosing the freight cars to assign to a train, it is most important to con
 
 For those looking to optimize their railways, I will post below a small list of cargo capacities and freight densities - and remember to leave sufficient space between cars! The freight density figures will not have this accounted for. The list below is sorted by total capacity.
 
+* 1-plank with aesthetic coal cargo ----------------------------- 40 stacks - 5.714 stacks/block
 * 1-plank with aesthetic cargo ---------------------------------- 54 stacks - 7.714 stacks/block
 * Small stakeflat with iron/copper/zinc/brass ------------------- 81 stacks - 9.000 stacks/block
+* Small stakeflat with logs/planks ----------------------------- 120 stacks - 13.33 stacks/block
 * Empty 2-plank ------------------------------------------------ 129 stacks - 18.43 stacks/block
 * Medium stakeflat with iron/copper/zinc/brass ----------------- 135 stacks - 12.27 stacks/block
 * Brake carriage ----------------------------------------------- 160 stacks - 14.55 stacks/block
-* Small stakeflat with logs/planks ----------------------------- 162 stacks - 18.00 stacks/block
 * Large stakeflat with iron/copper/zinc/brass ------------------ 189 stacks - 14.54 stacks/block
+* Medium stakeflat with logs/planks ---------------------------- 200 stacks - 18.18 stacks/block
 * Flatbed tram with 8 barrels ---------------------------------- 216 stacks - 30.86 stacks/block
 * Works carriage ----------------------------------------------- 240 stacks - 21.82 stacks/block
 * Small stakeflat with barrels --------------------------------- 243 stacks - 48.60 stacks/block
-* Medium stakeflat with logs/planks ---------------------------- 270 stacks - 24.55 stacks/block
-* Bogie hopper ------------------------------------------------- 429 stacks - 39.00 stacks/block
+* Large stakeflat with logs/planks ----------------------------- 280 stacks - 21.54 stacks/block
 * 1-plank with vaults ------------------------------------------ 300 stacks - 42.86 stacks/block
 * Postal carriage ---------------------------------------------- 320 stacks - 29.01 stacks/block
 * Boxcar with vaults ------------------------------------------- 320 stacks - 45.71 stacks/block
-* Large stakeflat with logs/planks ----------------------------- 378 stacks - 29.08 stacks/block
+* 2-plank with aesthetic coal cargo ---------------------------- 340 stacks - 48.57 stacks/block
 * Medium stakeflat with barrels -------------------------------- 405 stacks - 36.81 stacks/block
 * 1-plank with barrels & chests -------------------------------- 405 stacks - 57.86 stacks/block
+* Bogie hopper ------------------------------------------------- 429 stacks - 39.00 stacks/block (Inaccurate, needs recalculation)
 * Boxcar with barrels ------------------------------------------ 432 stacks - 61.61 stacks/block
 * 2-plank with aesthetic cargo --------------------------------- 459 stacks - 65.57 stacks/block
 * 2-plank with barrels & chests -------------------------------- 534 stacks - 76.29 stacks/block
-* Small stakeflat with vault/vault tram ------------------------ 540 stacks - 77.14 stacks/block
+* Small stakeflat with vault ----------------------------------- 540 stacks - 77.14 stacks/block
 * Large stakeflat with barrels --------------------------------- 567 stacks - 63.00 stacks/block
 * Bogie boxcar with vaults ------------------------------------- 640 stacks - 58.18 stacks/block
 * GWR Parcel Van, Bogie ---------------------------------------- 720 stacks - 48.00 stacks/block
