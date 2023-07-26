@@ -85,6 +85,20 @@ Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk
 The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
 ![2023-04-05_18 09 07](https://user-images.githubusercontent.com/41384786/230240226-2d2b306a-26df-4c77-8b6b-9325945ee1b5.png)
 
+### Hammerhead Advanced
+With the addition of Steam & Rails' three-axle bogies and Create's Copycat Panels, I decided to give the Hammerhead a facelift.
+
+![2023-07-25_23 33 44](https://github.com/DetectiveSky/skys-trains/assets/41384786/daf59540-f809-475d-82cf-2d48646c5b27)
+
+# Advanced Rolling Stock
+
+## Plank Cars
+With Steam & Rails' new bogie types, I've decided to start making six-wheel single-bogie rolling stock, like old British stuff. The first of these are the new plank cars - both the 1-plank and 2-plank cars have been redone.
+
+### Gallery
+![2023-07-25_23 43 14](https://github.com/DetectiveSky/skys-trains/assets/41384786/eeb9c510-f70c-4706-90dd-df51b61f0189)
+![2023-07-25_23 43 25](https://github.com/DetectiveSky/skys-trains/assets/41384786/0157dd30-1c3e-4fc6-9c91-67a5d5b1aae0)
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
@@ -109,3 +123,4 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * Barracuda ------------------- 14 bogies in tow, 100% speed
 * UK Tenwheeler Advanced ------ 14 bogies in tow, 100% speed
 * UK Pacific ------------------ 14 bogies in tow, 100% speed
+* Hammerhead Advanced --------- 18 bogies in tow, 75% speed
