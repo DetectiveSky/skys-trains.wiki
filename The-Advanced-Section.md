@@ -96,8 +96,12 @@ With the addition of Steam & Rails' three-axle bogies and Create's Copycat Panel
 With Steam & Rails' new bogie types, I've decided to start making six-wheel single-bogie rolling stock, like old British stuff. The first of these are the new plank cars - both the 1-plank and 2-plank cars have been redone.
 
 ### Gallery
-![2023-07-25_23 43 14](https://github.com/DetectiveSky/skys-trains/assets/41384786/eeb9c510-f70c-4706-90dd-df51b61f0189)
-![2023-07-25_23 43 25](https://github.com/DetectiveSky/skys-trains/assets/41384786/0157dd30-1c3e-4fc6-9c91-67a5d5b1aae0)
+![2023-07-26_14 07 10](https://github.com/DetectiveSky/skys-trains/assets/41384786/33196596-21a2-44b4-9650-bfb3651d8579)
+![2023-07-26_14 07 56](https://github.com/DetectiveSky/skys-trains/assets/41384786/b2f73dde-3b5b-4bc5-b834-3e00ad9b047c)
+
+## Flatcars
+More six-wheel rolling stock - this time, a heavy-duty flatcar.
+![2023-07-26_14 13 13](https://github.com/DetectiveSky/skys-trains/assets/41384786/19e47144-e7a9-41d8-9687-688d4ebec97a)
 
 # Aesthetics vs. Performance Advanced
 
