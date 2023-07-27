@@ -12,7 +12,7 @@ With Steam & Rails' new update I wanted to make a Planet-type locomotive. This w
 
 ## Tier 1
 ### Small Fry 0-4-0T
-After finding the 0-4-0 bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
+After finding the 0-4-0 power bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
 
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
@@ -76,13 +76,13 @@ Named for the blocky shape.
 ![2023-03-06_22 54 50](https://user-images.githubusercontent.com/41384786/223327282-bad3988d-ced6-46e8-af95-de21d070933f.png)
 
 ### Great White 4-6-0
-An experiment with using Extended Bogies to miniaturize the [Great Blue](https://github.com/DetectiveSky/skys-trains/wiki#great-blue-4-6-0). Also comes with a cab variant.
+An experiment with using Extended Bogies to miniaturize the [Great Blue](https://github.com/DetectiveSky/skys-trains/wiki#great-blue-4-6-0). Also comes with a cab variant. As of July 2023 the cab is now standard.
 
 ![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
 ![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
 
 ### Barracuda 4-6-2 (UNUSABLE)
-I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
+I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version. As of July 2023 the cab is now standard.
 
 ![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
 ![2023-03-11_15 58 12](https://user-images.githubusercontent.com/41384786/224511398-e51b0802-e26e-49fa-a5aa-a30d72c6f3ec.png)
