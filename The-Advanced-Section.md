@@ -4,6 +4,12 @@ The "Advanced" section of the repo is meant as a warning that addons to Create a
 That being said - allow me to go over the different engines you can use!
 
 # Engines
+## Tier 0
+### Minnow 2-2-0
+With Steam & Rails' new update I wanted to make a Planet-type locomotive. This was the result, very much based off of Rocket and Planet.
+
+![2023-07-27_10 25 47](https://github.com/DetectiveSky/skys-trains/assets/41384786/9c7023cc-596c-43a8-9835-e7fa0afba91e)
+
 ## Tier 1
 ### Small Fry 0-4-0T
 After finding the 0-4-0 bogie, I wanted to see how small I could make an engine. It reminds me a little of the Flying Bufferbeam.
@@ -45,6 +51,11 @@ Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk
 Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk-six-coupled-0-6-0), it only comes in blue.
 
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
+
+### Dugong Advanced 0-6-0
+Dugong now has a new six-wheeled tender, smoke effects, and new cladding using Copycat blocks.
+
+![2023-07-27_10 38 50](https://github.com/DetectiveSky/skys-trains/assets/41384786/aa096679-084b-46a7-b499-444d519d6c08)
 
 ## Tier 4
 ### Salmon 4-4-2 (UNUSABLE)
@@ -114,6 +125,8 @@ Can you guess what this is? Unlike the vanilla carriage, the Advanced is merely 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
 
 ## Locomotives
+### Tier 0
+* Minnow ---------------------- 3 bogies in tow, 25% speed
 ### Tier 1
 * Small Fry ------------------- 6 bogies in tow, 25% speed
 ### Tier 2
@@ -124,6 +137,7 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * UK 0-4-4 Advanced ----------- 10 bogies in tow, 75% speed
 * UK Sixcoupled Tank Advanced - 14 bogies in tow, 50% speed
 * UK Sixcoupled Advanced ------ 14 bogies in tow, 50% speed
+* Dugong Advanced ------------- 14 bogies in tow, 50% speed
 ### Tier 4
 * Narwhal --------------------- 18 bogies in tow, 50% speed
 * Salmon ---------------------- 10 bogies in tow, 100% speed
