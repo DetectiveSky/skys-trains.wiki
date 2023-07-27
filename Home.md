@@ -94,10 +94,11 @@ It's the [0-4-4](https://github.com/DetectiveSky/skys-trains/wiki#uk-0-4-4t) but
 
 ## Tier 4
 ### Hammerhead Steam-Electric
-So named for its double ended design. Inspired by the SR Leader class. It can carry two barrels of fuel (or 54 stacks), the highest capcity-to-bogie ratio of the repo. 
+So named for its double ended design. Inspired by the SR Leader class.
 
-![2022-11-09_22 19 58](https://user-images.githubusercontent.com/41384786/200993676-441d9ef3-b46e-4697-8893-1884bda2a6f6.png)
-![2022-11-09_22 19 02](https://user-images.githubusercontent.com/41384786/200993684-a3bd71e3-758e-46d6-8221-bd8c106638d3.png)
+![2023-07-27_00 46 30](https://github.com/DetectiveSky/skys-trains/assets/41384786/32e0578d-393a-4ab2-a38c-063a01b3dca8)
+![2023-07-27_00 46 40](https://github.com/DetectiveSky/skys-trains/assets/41384786/97adbfe7-2957-46b7-aea2-5f42c6977f20)
+![2023-07-27_00 46 45](https://github.com/DetectiveSky/skys-trains/assets/41384786/be62e8be-ffb6-45eb-97c1-56c7f3c2af5d)
 
 ## Tier 5
 ### Great Blue 4-6-0
