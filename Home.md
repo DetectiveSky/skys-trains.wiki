@@ -40,13 +40,13 @@ I wanted to make a little shunter to go with [Dolphin](https://github.com/Detect
 
 ## Tier 2
 ### Beluga 4-2-0
-Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on fuel. As of March 2023 I've added a cab to protect against the elements.
+Named for its shape. Early versions had no tender; that came later once I realized how silly it looked without one. As of November 2022 a low-mounted item interface has been added to the tender to allow the engine to stock up on fuel. As of March 2023 I've added a cab to protect against the elements, and as of July 2023 the cab is now standard.
 
 ![2022-11-09_16 02 48](https://user-images.githubusercontent.com/41384786/200954320-8f8416b7-5655-478e-b59e-5359e06060dc.png)
 ![2023-03-08_13 49 36](https://user-images.githubusercontent.com/41384786/223807532-09770c32-f30e-4c8c-8a01-b240c9241529.png)
 
 ### Manatee 0-4-0
-I decided to make a tender version of [Porpoise](https://github.com/DetectiveSky/skys-trains/wiki#porpoise-0-4-0t), like [Beluga](https://github.com/DetectiveSky/skys-trains/wiki#beluga-4-2-0) and [Dolphin](https://github.com/DetectiveSky/skys-trains/wiki#dolphin-4-2-0t). There's also a version with a cab.
+I decided to make a tender version of [Porpoise](https://github.com/DetectiveSky/skys-trains/wiki#porpoise-0-4-0t), like [Beluga](https://github.com/DetectiveSky/skys-trains/wiki#beluga-4-2-0) and [Dolphin](https://github.com/DetectiveSky/skys-trains/wiki#dolphin-4-2-0t). There's also a version with a cab. As of July 2023, the cab is now standard.
 
 ![2023-03-08_13 48 23](https://user-images.githubusercontent.com/41384786/223807950-e3f3e217-19ca-4b87-a708-05ae94e8d269.png)
 ![2023-03-08_13 48 34](https://user-images.githubusercontent.com/41384786/223807954-28d558d0-8d7d-4764-bf19-258c5981ee71.png)
@@ -58,13 +58,13 @@ Landshark started as an early [Beluga](https://github.com/DetectiveSky/skys-trai
 
 ## Tier 3
 ### Killer Whale 4-4-0
-I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer [Beluga](https://github.com/DetectiveSky/skys-trains/wiki#beluga-4-2-0). As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine. As of March 2023 I've added a cab.
+I felt like making one of those fancy shmancy trains that look like they're putting three or more bogies together, so i did, now there is a 4-4-0 for extra freight hauling power, or perhaps aesthetics. Probably just aesthetics. It's pretty much just a longer [Beluga](https://github.com/DetectiveSky/skys-trains/wiki#beluga-4-2-0). As of November 2022 there is now a low-slung item interface in the tender for loading fuel, and the tender's capacity has been increased to 54 stacks to make up for the extra bogie devoted to the engine. As of March 2023 I've added a cab, and as of July 2023 the cab is now standard.
 
 ![2022-11-10_09 39 41](https://user-images.githubusercontent.com/41384786/201129478-52ea1ef6-1707-4f03-ab84-8c128149cf24.png)
 ![2023-03-08_13 49 24](https://user-images.githubusercontent.com/41384786/223807625-10c6bfc8-a655-4a76-b738-01dbae2aa016.png)
 
 ### Dugong 0-6-0
-Much like [Manatee](https://github.com/DetectiveSky/skys-trains/wiki#manatee-0-4-0), but the counterpart of the [Killer Whale](https://github.com/DetectiveSky/skys-trains/wiki#killer-whale-4-4-0). Also comes with a cab.
+Much like [Manatee](https://github.com/DetectiveSky/skys-trains/wiki#manatee-0-4-0), but the counterpart of the [Killer Whale](https://github.com/DetectiveSky/skys-trains/wiki#killer-whale-4-4-0). Also comes with a cab. As of July 2023 the cab is now standard.
 
 ![2023-03-08_14 35 29](https://user-images.githubusercontent.com/41384786/223825598-2644f53c-5d55-4049-bef5-2f0ca06b3e11.png)
 ![2023-03-08_14 33 14](https://user-images.githubusercontent.com/41384786/223825622-8f033dba-0c73-4825-8ba5-c5c7469fda7c.png)
@@ -102,7 +102,7 @@ So named for its double ended design. Inspired by the SR Leader class.
 
 ## Tier 5
 ### Great Blue 4-6-0
-This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab.
+This is the largest engine I will ever build for this mod, and the only one with a bogie-mounted tender. It is taller, longer, and more complex than all of its peers, and its tender (with a built-in item interface for loading coal) has the highest fuel capacity of all of my engines at 108 stacks. In total, it has six bogies and is 22 blocks long. As of March 2023 I've added a cab, and as of July 2023 the cab is now standard.
 
 ![2022-11-10_09 47 21](https://user-images.githubusercontent.com/41384786/201129714-f926d588-a43f-485a-8ca7-83aa3d553460.png)
 ![2023-03-08_13 49 14](https://user-images.githubusercontent.com/41384786/223807710-c290f394-f147-48e6-825e-a2cba3da4968.png)
