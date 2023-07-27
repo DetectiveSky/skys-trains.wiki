@@ -95,18 +95,25 @@ With the addition of Steam & Rails' three-axle bogies and Create's Copycat Panel
 ## Plank Cars
 With Steam & Rails' new bogie types, I've decided to start making six-wheel single-bogie rolling stock, like old British stuff. The first of these are the new plank cars - both the 1-plank and 2-plank cars have been redone.
 
-### Gallery
 ![2023-07-26_14 07 10](https://github.com/DetectiveSky/skys-trains/assets/41384786/33196596-21a2-44b4-9650-bfb3651d8579)
 ![2023-07-26_14 07 56](https://github.com/DetectiveSky/skys-trains/assets/41384786/b2f73dde-3b5b-4bc5-b834-3e00ad9b047c)
 
 ## Flatcars
 More six-wheel rolling stock - this time, a heavy-duty flatcar.
+
 ![2023-07-26_14 13 13](https://github.com/DetectiveSky/skys-trains/assets/41384786/19e47144-e7a9-41d8-9687-688d4ebec97a)
+
+## Carriages
+Can you guess what this is? Unlike the vanilla carriage, the Advanced is merely a compartment carriage, and has no corridor. This may change.
+
+![2023-07-26_23 52 15](https://github.com/DetectiveSky/skys-trains/assets/41384786/c7aa6d5c-deac-4d82-908d-6db23c3f952c)
+![2023-07-26_23 52 27](https://github.com/DetectiveSky/skys-trains/assets/41384786/872d0ded-996a-4ce6-86ca-fc50f4011ce4)
 
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
 
+## Locomotives
 ### Tier 1
 * Small Fry ------------------- 6 bogies in tow, 25% speed
 ### Tier 2
@@ -128,3 +135,6 @@ See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-
 * UK Tenwheeler Advanced ------ 14 bogies in tow, 100% speed
 * UK Pacific ------------------ 14 bogies in tow, 100% speed
 * Hammerhead Advanced --------- 18 bogies in tow, 75% speed
+
+## Carriages
+* Advanced Small Carriage - 8 seats, 1.14 seats/block
