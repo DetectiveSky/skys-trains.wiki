@@ -11,7 +11,7 @@ After finding the 0-4-0 bogie, I wanted to see how small I could make an engine.
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
 ## Tier 2
-### UK Single 4-2-2
+### UK Single 4-2-2 (UNUSABLE)
 It's the first time I've used the default driving wheels in this entire mod. Unfortunately I couldn't get a picture, the world corrupted and it can't be loaded (because it uses an unlinked bogie).
 
 ## Tier 3
@@ -47,7 +47,7 @@ Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk
 ![2023-03-23_20 24 25](https://user-images.githubusercontent.com/41384786/227393392-ca6b3016-c15a-4ee5-a8ae-996d766fe947.png)
 
 ## Tier 4
-### Salmon 4-4-2
+### Salmon 4-4-2 (UNUSABLE)
 My first engine that uses unlinked bogies. Also comes with a cab variant.
 
 ![2023-03-06_23 04 36](https://user-images.githubusercontent.com/41384786/223327396-a1f094ee-0821-4205-bea7-46554b00304c.png)
@@ -70,7 +70,7 @@ An experiment with using Extended Bogies to miniaturize the [Great Blue](https:/
 ![2023-03-06_22 21 30](https://user-images.githubusercontent.com/41384786/223327255-1a8bab87-a84b-42ac-ab21-d67d2e8930d3.png)
 ![2023-03-11_15 57 15](https://user-images.githubusercontent.com/41384786/224511376-9987691f-d68b-475e-a1fb-cf8c3eb4b41e.png)
 
-### Barracuda 4-6-2
+### Barracuda 4-6-2 (UNUSABLE)
 I've always loved Pacifics, and it was only a matter of time before I made one. Also comes with a cab version.
 
 ![2023-03-07_17 32 24](https://user-images.githubusercontent.com/41384786/223571653-2b07fbc8-2d72-4568-ae7c-f8c01a20d198.png)
@@ -81,11 +81,11 @@ Unlike the [vanilla version](https://github.com/DetectiveSky/skys-trains/wiki#uk
 
 ![2023-03-23_20 12 18](https://user-images.githubusercontent.com/41384786/227392974-220b0780-c786-4b30-8b0d-2dc12dc2b93f.png)
 
-### UK Pacific 4-6-2
+### UK Pacific 4-6-2 (UNUSABLE)
 The middle bogie will need to be unlinked when loading this engine. It has a corridor tender, though, with three barrels for coal.
 ![2023-04-05_18 09 07](https://user-images.githubusercontent.com/41384786/230240226-2d2b306a-26df-4c77-8b6b-9325945ee1b5.png)
 
-### Hammerhead Advanced
+### Hammerhead Advanced Co-Co
 With the addition of Steam & Rails' three-axle bogies and Create's Copycat Panels, I decided to give the Hammerhead a facelift.
 
 ![2023-07-25_23 33 44](https://github.com/DetectiveSky/skys-trains/assets/41384786/daf59540-f809-475d-82cf-2d48646c5b27)
