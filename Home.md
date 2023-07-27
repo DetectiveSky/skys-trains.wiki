@@ -93,7 +93,7 @@ It's the [0-4-4](https://github.com/DetectiveSky/skys-trains/wiki#uk-0-4-4t) but
 ![2023-02-19_17 44 23](https://user-images.githubusercontent.com/41384786/219980482-6b132fd3-908f-4e3c-a84c-244e31f3b244.png)
 
 ## Tier 4
-### Hammerhead Steam-Electric
+### Hammerhead Bo-Bo
 So named for its double ended design. Inspired by the SR Leader class.
 
 ![2023-07-27_00 46 30](https://github.com/DetectiveSky/skys-trains/assets/41384786/32e0578d-393a-4ab2-a38c-063a01b3dca8)
