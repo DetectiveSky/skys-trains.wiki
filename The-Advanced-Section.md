@@ -17,8 +17,10 @@ After finding the 0-4-0 power bogie, I wanted to see how small I could make an e
 ![2023-03-06_22 21 04](https://user-images.githubusercontent.com/41384786/223327584-9da762ab-7b1a-4628-935b-385e34e61784.png)
 
 ## Tier 2
-### UK Single 4-2-2 (UNUSABLE)
-It's the first time I've used the default driving wheels in this entire mod. Unfortunately I couldn't get a picture, the world corrupted and it can't be loaded (because it uses an unlinked bogie).
+### UK Single 4-2-2
+It's the first time I've used the default driving wheels in this entire mod. Since Create 5.1 and Steam & Rails have updated things since its first design, it's been improved to match.
+
+![2023-07-28_11 19 28](https://github.com/DetectiveSky/skys-trains/assets/41384786/376425c5-e284-4027-83d5-53a1af096d73)
 
 ## Tier 3
 ### Narwhal 0-6-0T
