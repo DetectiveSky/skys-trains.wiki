@@ -120,6 +120,34 @@ Can you guess what this is? Unlike the vanilla carriage, the Advanced is merely 
 ![2023-07-26_23 52 15](https://github.com/DetectiveSky/skys-trains/assets/41384786/c7aa6d5c-deac-4d82-908d-6db23c3f952c)
 ![2023-07-26_23 52 27](https://github.com/DetectiveSky/skys-trains/assets/41384786/872d0ded-996a-4ce6-86ca-fc50f4011ce4)
 
+# Requirements Chart
+Prefab - S&R/M&T/EB
+
+## Engines
+Minnow - Y/Y/N
+Small Fry - Y/Y/Y
+UK Single - Y/Y/Y
+Narwhal - Y/Y/Y
+Squid - Y/Y/Y
+UK American Advanced - Y/Y/Y
+UK 0-4-4 Advanced - Y/Y/Y
+UK Sixcoupled Tank Advanced - Y/Y/Y
+UK Sixcoupled Advanced - Y/Y/Y
+Dugong Advanced - Y/Y/N
+Salmon - Y/Y/Y
+UK Mogul - Y/Y/Y
+Iceberg - Y/Y/Y
+Great White - Y/Y/Y
+Barracuda - Y/Y/Y
+UK Tenwheeler Advanced - Y/Y/Y
+UK Pacific - Y/Y/Y
+Hammerhead Advanced - Y/Y/N
+
+## Rolling Stock
+Plank Car Advanced - Y/Y/N
+Flatcar Advanced - Y/Y/N
+Carriage Advanced - Y/Y/N
+
 # Aesthetics vs. Performance Advanced
 
 See the [base page](https://github.com/DetectiveSky/skys-trains/wiki/Aesthetics-vs.-Performance#engine-roles) to understand what's going on here.
